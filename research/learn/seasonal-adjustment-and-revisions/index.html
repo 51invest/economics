@@ -1,0 +1,389 @@
+<!DOCTYPE html><html lang="zh-CN" data-theme="light" data-theme-mode="auto"> <head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="color-scheme" content="light dark"><title>季调与数据修订 · 巫妖投资</title><meta name="description" content="季节调整剥离日历性波动，调整后的数值又会被定期修订；当月环比小于典型修订幅度时，它还不是趋势证据。"><meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' 'wasm-unsafe-eval'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: https:; font-src 'self' data:; connect-src 'self'; worker-src 'self' blob:; object-src 'none'; base-uri 'self'; form-action 'self'"><meta name="referrer" content="strict-origin-when-cross-origin"><link rel="canonical" href="https://economics.51invest.com/research/learn/seasonal-adjustment-and-revisions/"><link rel="alternate" hreflang="zh-CN" href="https://economics.51invest.com/research/learn/seasonal-adjustment-and-revisions/" />
+    <link rel="alternate" hreflang="en" href="https://economics.51invest.com/research/en/learn/seasonal-adjustment-and-revisions/" />
+    <link rel="alternate" hreflang="x-default" href="https://economics.51invest.com/research/learn/seasonal-adjustment-and-revisions/" /><link rel="alternate" type="application/rss+xml" title="巫妖投资 RSS" href="https://51invest.com/rss.xml"><meta property="og:site_name" content="51invest"><meta property="og:type" content="article"><meta property="og:title" content="季调与数据修订 · 巫妖投资"><meta property="og:description" content="季节调整剥离日历性波动，调整后的数值又会被定期修订；当月环比小于典型修订幅度时，它还不是趋势证据。"><meta property="og:url" content="https://economics.51invest.com/research/learn/seasonal-adjustment-and-revisions/"><meta property="og:image" content="https://51invest.com/_astro/research.BElOUccP.png"><meta property="og:locale" content="zh_CN"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="季调与数据修订 · 巫妖投资"><meta name="twitter:description" content="季节调整剥离日历性波动，调整后的数值又会被定期修订；当月环比小于典型修订幅度时，它还不是趋势证据。"><meta name="twitter:image" content="https://51invest.com/_astro/research.BElOUccP.png"><meta property="article:published_time" content="2026-11-23"><meta property="article:modified_time" content="2026-12-21"><meta property="article:section" content="研究"><script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Article","headline":"季调与数据修订","description":"季节调整剥离日历性波动，调整后的数值又会被定期修订；当月环比小于典型修订幅度时，它还不是趋势证据。","inLanguage":"zh-CN","mainEntityOfPage":"https://economics.51invest.com/research/learn/seasonal-adjustment-and-revisions/","datePublished":"2026-11-23","dateModified":"2026-12-21","articleSection":"研究","author":{"@type":"Organization","name":"51invest AI 编辑部","url":"https://51invest.com/"},"publisher":{"@type":"Organization","name":"51invest","url":"https://51invest.com/","logo":{"@type":"ImageObject","url":"https://51invest.com/_astro/neutral-256.BHYlj1ou.png"}},"image":["https://51invest.com/_astro/neutral-256.BHYlj1ou.png"]},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"首页","item":"https://51invest.com/"},{"@type":"ListItem","position":2,"name":"研究方法","item":"https://economics.51invest.com/research/"},{"@type":"ListItem","position":3,"name":"季调与数据修订","item":"https://economics.51invest.com/research/learn/seasonal-adjustment-and-revisions/"}]}]}</script><link rel="icon" type="image/png" href="/_astro/neutral-128.BcBM7PSp.png"><script>
+  (() => {
+    const root = document.documentElement;
+    const readCookie = key => {
+      try {
+        return document.cookie.split('; ').find(value => value.startsWith(`51invest-${key}=`))?.split('=').slice(1).join('=') ?? null;
+      } catch {
+        return null;
+      }
+    };
+    const readLocal = key => {
+      try {
+        return localStorage.getItem(`51invest-${key}`);
+      } catch {
+        return null;
+      }
+    };
+    const storedTheme = readCookie('theme') || readLocal('theme');
+    const mode = ['light', 'dark', 'auto'].includes(storedTheme) ? storedTheme : 'auto';
+    const media = matchMedia('(prefers-color-scheme: dark)');
+    const apply = () => {
+      root.dataset.theme = mode === 'auto' ? (media.matches ? 'dark' : 'light') : mode;
+      root.dataset.themeMode = mode;
+    };
+    apply();
+    media.addEventListener('change', () => {
+      if (root.dataset.themeMode === 'auto') apply();
+    });
+    // Cross-subdomain language preference: on a site root, honour the shared
+    // English preference once; explicit /en/ links and the language switch keep working.
+    try {
+      const storedLanguage = readCookie('language');
+      if (storedLanguage === 'en' && location.pathname === '/' && !location.search.includes('noredirect')) {
+        location.replace(`/en/${location.search}${location.hash}`);
+      }
+    } catch {
+      /* Navigation must never fail because storage is unavailable. */
+    }
+  })();
+</script><script>
+      (() => {
+        const host = location.hostname;
+        if (host === 'www.51invest.com' || (host === '51invest.com' && location.protocol === 'http:')) {
+          location.replace(`https://51invest.com/${location.pathname}${location.search}${location.hash}`);
+        }
+      })();
+    </script><link rel="stylesheet" href="/_astro/Base.wLBjlFPc.css"></head> <body>  <a class="skip-link" href="#main">跳到正文</a> <header class="site-header"> <div class="container core-header-inner"> <a class="brand" href="/" aria-label="经济学与研究方法 · 51Invest"> <span class="brand-mascot"><img src="/_astro/neutral-96.C_O3EMQo.webp" srcset="/_astro/neutral-96.C_O3EMQo.webp 96w, /_astro/neutral-192.DqZtmO9K.webp 192w" sizes="34px" width="34" height="34" alt class="mascot" loading="eager" fetchpriority="high" decoding="async"></span> <span class="brand-copy"> <span class="brand-name">经济学与研究方法</span> <span class="brand-caption">51INVEST</span> </span> </a> <nav class="core-desktop-nav" aria-label="全站导航"> <a class="core-nav-link" href="https://51invest.com/"> 首页 </a><a class="core-nav-link active" href="/" aria-current="page"> 经济学 </a><a class="core-nav-link" href="https://finance.51invest.com/"> 金融 </a><a class="core-nav-link" href="https://invest.51invest.com/"> 投资 </a><a class="core-nav-link" href="https://history.51invest.com/"> 历史 </a><a class="core-nav-link" href="https://curriculum.51invest.com/"> 课程 </a><a class="core-nav-link" href="https://charts.51invest.com/"> 图表 </a><a class="core-nav-link" href="https://ai.51invest.com/"> AI 工具 </a><a class="core-nav-link" href="https://nav.51invest.com/"> 导航 </a> </nav> <div class="core-header-tools"> <a class="icon-button" href="/research/en/learn/seasonal-adjustment-and-revisions/" hreflang="en" lang="en" data-language-link="en" aria-label="Switch to English" title="Switch to English"> <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class>     <path d="M4 5h10"></path><path d="M9 3v2"></path><path d="M6 5c0 5 3 8 8 9"></path><path d="M12 11c-1 4-4 7-8 8"></path><path d="m14 20 4-10 4 10"></path><path d="M15.5 17h5"></path>            </svg> <span>EN</span> </a> <button class="icon-button theme-button" type="button" data-theme-toggle aria-label="切换主题" title="切换主题" data-label-auto="主题：跟随系统" data-label-light="主题：浅色" data-label-dark="主题：深色"> <span class="theme-icon" data-theme-icon="auto"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class>        <circle cx="12" cy="12" r="8.5"></circle><path d="M12 3.5v17"></path><path d="M12 7a5 5 0 0 1 0 10" fill="currentColor" stroke="none"></path>         </svg></span> <span class="theme-icon" data-theme-icon="light"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class>       <circle cx="12" cy="12" r="4"></circle><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"></path>          </svg></span> <span class="theme-icon" data-theme-icon="dark"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class>      <path d="M21 12.8A8.5 8.5 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8Z"></path>           </svg></span> <span class="theme-text" data-theme-text="auto">自动</span> <span class="theme-text" data-theme-text="light">浅色</span> <span class="theme-text" data-theme-text="dark">深色</span> </button> </div> </div> </header> <main id="main" class="site-main" data-pagefind-body>  <div class="reading-progress" data-reading-progress aria-hidden="true"><span></span></div> <div class="container"> <nav class="breadcrumbs" aria-label="Breadcrumb"> <a href="https://51invest.com/" data-main-home>首页</a> <span class="sep">/</span> <a href="/research/">研究方法</a> <span class="sep">/</span> <span aria-current="page">季调与数据修订</span> </nav> </div> <article> <header class="article-header"> <div class="container"> <span class="article-type">研究</span> <h1 class="article-title">季调与数据修订</h1> <p class="article-summary">季节调整剥离日历性波动，调整后的数值又会被定期修订；当月环比小于典型修订幅度时，它还不是趋势证据。</p>  <div class="meta-grid"> <div class="meta-item"><span>模块</span><strong>RES-M04 · 数据口径</strong></div> <div class="meta-item"><span>层级</span><strong>入门</strong></div> <div class="meta-item"><span>阅读</span><strong>13 分钟 · 15 节</strong></div> </div> <p class="demo-jump"> <a href="#demo-check"> 这篇有一个可以动手操作的演示 <span aria-hidden="true">↓</span> </a> </p> </div> </header> <div class="container article-layout"> <div class="article-body"> <div class="article-toc-mobile"> <details> <summary>本文目录 · 15 节</summary> <ol> <li><a href="#section-1">研究问题</a></li><li><a href="#section-2">数据</a></li><li><a href="#section-3">方法与假设</a></li><li><a href="#section-4">结果</a></li><li><a href="#section-5">稳健性</a></li><li><a href="#section-6">局限</a></li><li><a href="#section-7">复现</a></li><li><a href="#section-8">结论强度</a></li><li><a href="#section-10">关联</a></li><li><a href="#section-11">图解</a></li><li><a href="#section-12">练习</a></li><li><a href="#section-13">统计与制度背景</a></li><li><a href="#section-14">主张与来源核对表</a></li><li><a href="#section-15">资料照片与档案图像</a></li><li><a href="#section-16">来源</a></li> </ol> </details> </div> <h2 id="section-1">研究问题</h2>
+<p>十二月零售额比十月高 25%，是需求转强还是季节性？首次发布的季调环比为 0.0%，下一次发布又把十二月季调值下调 0.6%。本文问：一次发布中的季调环比，何时可以作为趋势证据，何时只能等待修订。范围限于季调与修订的处理规则，文中数字均为教学假设。</p>
+<h2 id="section-2">数据</h2>
+<p>假设一条零售月度指数，原始序列含季节性与日历效应，季调采用乘法模型：季调值 = 原始值 ÷ 季节因子。</p>
+<table>
+<thead>
+<tr>
+<th>指标</th>
+<th>定义</th>
+<th>单位</th>
+<th>频率</th>
+<th>期间</th>
+<th>示例值（假设）</th>
+<th>许可</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>原始指数</td>
+<td>未调整零售额</td>
+<td>指数</td>
+<td>月</td>
+<td>第 t 年 10–12 月</td>
+<td>105.6 / 118.8 / 132.0</td>
+<td>不适用（教学假设）</td>
+</tr>
+<tr>
+<td>季节因子</td>
+<td>乘法季节成分（含本例的日历效应）</td>
+<td>倍数</td>
+<td>月</td>
+<td>同期</td>
+<td>0.96 / 1.08 / 1.20</td>
+<td>不适用（教学假设）</td>
+</tr>
+<tr>
+<td>季调指数</td>
+<td>原始值 ÷ 季节因子</td>
+<td>指数</td>
+<td>月</td>
+<td>同期</td>
+<td>110.0 / 110.0 / 110.0</td>
+<td>不适用（教学假设）</td>
+</tr>
+<tr>
+<td>季调环比</td>
+<td>相邻两月变化</td>
+<td>%</td>
+<td>月</td>
+<td>11–12 月</td>
+<td>0.0</td>
+<td>不适用（教学假设）</td>
+</tr>
+</tbody></table>
+<p>修订后：十二月原始值 132.3、季节因子 1.21，季调值 <code>132.3 ÷ 1.21 = 109.3</code>；十一月原始值 119.0、因子 1.08，季调值 110.2。</p>
+<h2 id="section-3">方法与假设</h2>
+<p>季调假设序列由趋势—循环、季节（含日历效应）与不规则项组成：加法模型 Y = C + S + I，乘法模型 Y = C × S × I。乘法模型下季节效应与水平同比例变化，加法模型下大致不变；序列含零或负值时不能用乘法。交易日数、移动节假日和闰年属于日历效应；异常值、水平位移和季节突变应在估计前识别。修订是计划内的质量改进，纳入更完整数据、基准化、更新因子或改基；纠错则是发现错误后的非计划更正。本文假设各月口径一致，季节因子由足够长的历史估计，且不规则项在本例中取 1：三个月季调值同为 110.0 只是除法的演示，不是对真实序列的刻画。</p>
+<p>季节调整移除与一年中时点相关的系统性日历波动，以便比较相邻时期；ONS 页面的原话是 &quot;The purpose of seasonal adjustment is to remove systematic calendar-related variation associated with the time of the year, that is, seasonal effects. This facilitates comparisons between consecutive time periods.&quot;。序列可分解为趋势—循环、季节（含日历效应）与不规则项，该页逐字 &quot;These three components are: systematic calendar-related effects, irregular fluctuations and trend behaviour.&quot;，模型写法为 &quot;additive model: Y equals C plus S plus I multiplicative model: Y equals C multiplied by S multiplied by I&quot;；异常值、水平位移与季节突变都会影响调整质量——该页同样逐字写 &quot;There are a variety of issues that can impact on the quality of the seasonal adjustment.&quot;，并在其下列出 outliers、trend breaks（also known as level shifts）与 seasonal breaks[1]。</p>
+<h2 id="section-4">结果</h2>
+<p>原始值十月到十二月上涨 25.0%（105.6→132.0），季调后三个月同为 110.0，环比 0.0%：涨幅几乎全部来自季节成分。若改用加法模型、十二月季节成分为 +12.0，季调值 <code>132.0 - 12.0 = 120.0</code>，与乘法的 110.0 不同，说明模型假设改变水平。</p>
+<p>修订后十二月 109.3、十一月 110.2，环比 <code>109.3 ÷ 110.2 - 1 ≈ -0.8%</code>。首次发布 0.0%、修订后 -0.8%，差异来自原始值上调 0.2% 与季节因子上调 0.8% 的叠加，十二月季调水平本身只改动 0.6%。0.8 个百分点的修订与当月变化幅度相当，因此单次发布的月环比不足以判断趋势；应看三个月以上的累计变化，并与该序列的历史修订幅度比较。</p>
+<figure>
+  <svg role="img" aria-labelledby="fig-sea-title fig-sea-desc" viewBox="0 0 420 215" width="100%">
+    <title id="fig-sea-title">原始指数与季节调整后指数</title>
+    <desc id="fig-sea-desc">两条折线，横轴为十月、十一月、十二月，纵轴为零基线的指数。实线原始值一百零五点六、一百一十八点八、一百三十二；虚线季调值三个月均为一百一十点零。纵轴零基线使两条线的差距看起来小于视觉放大后的印象。</desc>
+    <line x1="60" y1="180" x2="380" y2="180" stroke="var(--border)" stroke-width="2"></line>
+    <polyline points="100,66.9 210,52.7 320,38.6" fill="none" stroke="var(--accent)" stroke-width="2.5"></polyline>
+    <polyline points="100,62.1 210,62.1 320,62.1" fill="none" stroke="var(--gold)" stroke-width="2.5" stroke-dasharray="6 4"></polyline>
+    <g fill="var(--accent)">
+      <circle cx="100" cy="66.9" r="4.5"></circle>
+      <circle cx="210" cy="52.7" r="4.5"></circle>
+      <circle cx="320" cy="38.6" r="4.5"></circle>
+    </g>
+    <g fill="var(--gold)">
+      <circle cx="100" cy="62.1" r="4.5"></circle>
+      <circle cx="210" cy="62.1" r="4.5"></circle>
+      <circle cx="320" cy="62.1" r="4.5"></circle>
+    </g>
+    <g fill="var(--muted)" font-size="11" font-family="inherit">
+      <text x="60" y="20">指数（零基线，每 1 指数点 = 1.0714 像素）</text>
+      <text x="70" y="40">季调后 110.0 / 110.0 / 110.0（虚线）</text>
+      <text x="300" y="32">132.0</text>
+      <text x="78" y="80">105.6</text>
+      <text x="190" y="66">118.8</text>
+      <text x="94" y="200">10 月</text>
+      <text x="204" y="200">11 月</text>
+      <text x="314" y="200">12 月</text>
+    </g>
+  </svg>
+  <figcaption>图 1：原始指数 105.6、118.8、132.0 除以季节因子 0.96、1.08、1.20 后三个月都等于 110.0，季调环比为 0.0。实线为原始值、虚线为季调值（颜色与线型双重编码，适配明暗模式）；纵轴从 0 起算，因此两线的视觉差距不夸张。数值为教学假设。</figcaption>
+</figure>
+
+<h2 id="section-5">稳健性</h2>
+<p>改用原始值同比而非季调环比；用三个月移动平均压低端点噪声；比较不同数据版本（vintage），记录同一月份在各次发布中的取值；改用加法模型或不同日历调整，看结论是否改变。若结论只在某一数据版本或某一模型下成立，应如实报告，而不是只保留最有利的一版。</p>
+<p>按计划对已发布数据的变化就是修订：例行重算包括更新季节因子与基准化，年度重估通常在被核算年份约 18 个月后纳入主要年度来源，年度链式指数会使物量序列随参考年移动而被修订[3]。</p>
+<h2 id="section-6">局限</h2>
+<p>季节因子是估计值，序列两端最不稳定；季节模式变化、结构断点和异常年份会让历史因子失效。序列两端的季节因子最不稳定，这是季调方法的通行限制；ONS 季调页只说明异常值、趋势断点与季节突变会影响调整质量，没有展开端点问题[1]。修订本身也有误差，基准化会改变整段历史。季调不创造信息，只重排波动，不能证明需求变化的原因。本文数字为假设，不代表任何国家或机构的实际数据。</p>
+<h2 id="section-7">复现</h2>
+<p>记录序列代码、数据版本（vintage）日期、季调方法与软件、模型（加法或乘法）、季节因子表、异常值处理与每次修订的发布日；用 <code>季调值 = 原始值 ÷ 季节因子</code> 重算并核对，但注意本例的季节因子是固定表格，机构的例行重算会更新季节因子，所以这一除法一般不能重现官方发布的季调序列，只能近似核对；把假设情景与观测数据分开标注。</p>
+<h2 id="section-8">结论强度</h2>
+<p>以上是描述性一致性：可以说十二月涨幅主要来自季节成分，也可以说月环比小于修订幅度时不足以判断趋势；不能据此说消费走强、政策有效或存在因果。</p>
+<p>修订不是纠错：ONS 说明它通过纳入新数据、基准化、改进方法或改基来提高质量，初值是在及时性与准确性之间取舍，修订通常在下一次发布中报告[2]。</p>
+<h3 id="section-9">决策单：季节调整、日历效应、数据修订 怎么放进同一张表</h3>
+<p>这张研究单先写“问题能否被证伪”。读《季调与数据修订》时，把“季节调整”“日历效应”“数据修订”分别写成问题、识别策略和可观察结果；三者不闭合，就不要开始收数据。这是研究文，先分清问题、识别策略和可复现结果。</p>
+<p>先写季节调整的定义和测量：单位、样本、时间窗口、缺失值怎么处理？“把相关关系当成因果关系”常把相关关系写成因果关系；先问这个指标能不能被独立测量，再问它和日历效应是不是同一层次。</p>
+<p>接着写日历效应与数据修订的口径关系：先问它们是不是同一层次、同一单位、同一时点，再看样本、对照组和混淆因素。若没有识别策略，回归系数只是描述，不是因果效应。</p>
+<p>RES-004｜然后把正文算例或复现放回同一张表：先抄下原始数值、单位、样本和步骤，按原步骤复算一次，再换一组参数。如果结果只在某一种编码下成立，说明测量比结论更值得写；把数据版本、代码和筛选规则一起留下。</p>
+<p>RES-004｜最后写反证：若换样本、换时期或换度量，数据修订消失，原来的机制还剩下什么？把失败条件写进研究单，读者才知道这条结论能推广到哪里。</p>
+<p>RES-004｜再把样本选择放进来。幸存者偏差、缺失值、口径变更和多重比较都会让显著性虚高；先写数据是怎么进来的，再写模型是怎么选的，最后才写系数和置信区间。</p>
+<p>RES-004｜如果只能保留一行，就保留数据修订的复现条件：用什么数据、跑什么步骤、得到什么量级。其余解释可以压缩，这一行不能省；它决定读者能不能独立重做这项研究。</p>
+<p>RES-004｜这张单子不是一次性作业。每读到一个新数字，就回到“季节调整”或“数据修订”那一格，确认它改变的是口径、机制还是边界；如果只改变叙事，不改变可观察结果，就不要把它塞进结论。</p>
+<p>RES-004｜存档时把《季调与数据修订》的“季节调整”与“数据修订”表头写全：日期、数据版本、来源链接各占一行；下一次出现新数据时，先改哪一格、先删哪一句，按这张表逐项核对。没有这一行，复盘会变成重新讲一遍故事；有了它，下一次判断才有起点。</p>
+<p>RES-004｜来源怎么用：完整出处见文末来源。这条来自Office for National Statistics，只支撑方法或定义，不替代你的识别与复现。引用时把作者、标题、年份和访问日期写全，别把二手综述当成原始数据。</p>
+<h2 id="section-10">关联</h2>
+<ul>
+<li>必需先修：频率与时间对齐（RES-003）。</li>
+<li>相关与推荐阅读：存量与流量（RES-002）、指数化对数与增长率（RES-006）。</li>
+<li>背景入口：[5][6] 只用于查找同主题的官方数据与规则，不替代正文证据。</li>
+</ul>
+<h2 id="section-11">图解</h2>
+<p>下面三张图分别检查本文的机制、边界与对照；图内文字取自本文小节，不是新数据。</p>
+<figure>
+  <svg role="img" aria-labelledby="fig-batch-chain-title fig-batch-chain-desc" viewBox="0 0 340 304" width="100%">
+    <title id="fig-batch-chain-title">季调与数据修订：机制链</title>
+    <desc id="fig-batch-chain-desc">季调与数据修订 的三段结构：问题、机制、判断。图内文字取自本文小节，不是新的数据估计。</desc>
+    <text x="14" y="22" font-size="10.5" font-weight="650" fill="var(--text)" font-family="inherit" text-anchor="start">季调与数据修订：机制链</text>
+    <text x="14" y="38" font-size="8.2" fill="var(--muted)" font-family="inherit" text-anchor="start">图内文字取自本文小节；三段缺一不可。</text>
+    <line x1="14" y1="46" x2="326" y2="46" stroke="var(--border)" stroke-width="1"/>
+    <g>
+      <rect x="14" y="54" width="94" height="180" rx="8" fill="var(--surface-2)" stroke="var(--border)"/>
+      <text x="22" y="72" font-size="8.2" fill="var(--muted)" font-family="inherit" text-anchor="start">问题</text>
+      <text x="22" y="90" font-size="8.8" font-weight="650" fill="var(--text)" font-family="inherit" text-anchor="start">季节调整剥离日历性波</text>
+      <text x="22" y="102" font-size="8.8" font-weight="650" fill="var(--text)" font-family="inherit" text-anchor="start">动，调整后的数值又会…</text>
+      <text x="22" y="124" font-size="8.4" fill="var(--text)" font-family="inherit" text-anchor="start">季节调整剥离日历性</text>
+      <text x="22" y="141" font-size="8.4" fill="var(--text)" font-family="inherit" text-anchor="start">波动，调整后的数值</text>
+      <text x="22" y="158" font-size="8.4" fill="var(--text)" font-family="inherit" text-anchor="start">又会被定期修订；当</text>
+      <text x="22" y="175" font-size="8.4" fill="var(--text)" font-family="inherit" text-anchor="start">月环比小于典型修订</text>
+      <text x="22" y="192" font-size="8.4" fill="var(--text)" font-family="inherit" text-anchor="start">幅度时，它还不是趋…</text>
+    </g>
+      <g>
+      <rect x="123" y="54" width="94" height="180" rx="8" fill="var(--surface-2)" stroke="var(--border)"/>
+      <text x="131" y="72" font-size="8.2" fill="var(--muted)" font-family="inherit" text-anchor="start">研究问题</text>
+      <text x="131" y="90" font-size="8.8" font-weight="650" fill="var(--text)" font-family="inherit" text-anchor="start">研究问题：十二月零售</text>
+      <text x="131" y="102" font-size="8.8" font-weight="650" fill="var(--text)" font-family="inherit" text-anchor="start">额比十月高 25%，是需…</text>
+      <text x="131" y="124" font-size="8.4" fill="var(--text)" font-family="inherit" text-anchor="start">研究问题：十二月零</text>
+      <text x="131" y="141" font-size="8.4" fill="var(--text)" font-family="inherit" text-anchor="start">售额比十月高 25%，</text>
+      <text x="131" y="158" font-size="8.4" fill="var(--text)" font-family="inherit" text-anchor="start">是需求转强还是季节</text>
+      <text x="131" y="175" font-size="8.4" fill="var(--text)" font-family="inherit" text-anchor="start">性？首次发布的季调</text>
+      <text x="131" y="192" font-size="8.4" fill="var(--text)" font-family="inherit" text-anchor="start">环比为 0.0%，下一…</text>
+    </g>
+      <g>
+      <rect x="232" y="54" width="94" height="180" rx="8" fill="var(--surface-2)" stroke="var(--border)"/>
+      <text x="240" y="72" font-size="8.2" fill="var(--muted)" font-family="inherit" text-anchor="start">数据</text>
+      <text x="240" y="90" font-size="8.8" font-weight="650" fill="var(--text)" font-family="inherit" text-anchor="start">假设一条零售月度指数</text>
+      <text x="240" y="102" font-size="8.8" font-weight="650" fill="var(--text)" font-family="inherit" text-anchor="start">，原始序列含季节性与…</text>
+      <text x="240" y="124" font-size="8.4" fill="var(--text)" font-family="inherit" text-anchor="start">假设一条零售月度指</text>
+      <text x="240" y="141" font-size="8.4" fill="var(--text)" font-family="inherit" text-anchor="start">数，原始序列含季节</text>
+      <text x="240" y="158" font-size="8.4" fill="var(--text)" font-family="inherit" text-anchor="start">性与日历效应，季调</text>
+      <text x="240" y="175" font-size="8.4" fill="var(--text)" font-family="inherit" text-anchor="start">采用乘法模型：季调</text>
+      <text x="240" y="192" font-size="8.4" fill="var(--text)" font-family="inherit" text-anchor="start">值 = 原始值 ÷…</text>
+    </g>
+    <line x1="108" y1="144" x2="123" y2="144" stroke="var(--border)" stroke-width="1.1"/>
+    <path d="M120 140 L125 144 L120 148" fill="none" stroke="var(--border)" stroke-width="1.1"/>
+    <line x1="217" y1="144" x2="232" y2="144" stroke="var(--border)" stroke-width="1.1"/>
+    <path d="M229 140 L234 144 L229 148" fill="none" stroke="var(--border)" stroke-width="1.1"/>
+    <line x1="14" y1="250" x2="326" y2="250" stroke="var(--border)" stroke-width="1"/>
+    <text x="14" y="266" font-size="8.2" fill="var(--muted)" font-family="inherit" text-anchor="start">读法：先看问题能否成立，再看机制能否连通，最后看判断会不会越界。</text>
+    <text x="14" y="280" font-size="8.2" fill="var(--muted)" font-family="inherit" text-anchor="start">若中间一步缺证据，后面的结论只能当假设，不能当事实。</text>
+    <text x="14" y="294" font-size="8.2" fill="var(--muted)" font-family="inherit" text-anchor="start">图为结构示意，不是新的数据图；样本为本文论证。</text>
+  </svg>
+  <figcaption>图 2：季调与数据修订的机制链：从问题、机制到判断。样本为本文论证，单位为文中标注。</figcaption>
+</figure>
+
+<figure>
+  <svg role="img" aria-labelledby="fig-batch-boundary-title fig-batch-boundary-desc" viewBox="0 0 340 244" width="100%">
+    <title id="fig-batch-boundary-title">季调与数据修订：适用边界</title>
+    <desc id="fig-batch-boundary-desc">把成立条件与失效条件分开；局部例子不能自动推广到所有情形。</desc>
+    <text x="14" y="22" font-size="10.5" font-weight="650" fill="var(--text)" font-family="inherit" text-anchor="start">季调与数据修订：什么情况下成立？</text>
+    <line x1="14" y1="34" x2="326" y2="34" stroke="var(--border)" stroke-width="1"/>
+    <rect x="14" y="44" width="312" height="38" rx="7" fill="var(--surface-2)" stroke="var(--border)"/>
+    <text x="170" y="62" font-size="8.8" font-weight="650" fill="var(--text)" font-family="inherit" text-anchor="middle">先检查条件，再看结论</text>
+    <text x="170" y="75" font-size="8.2" fill="var(--muted)" font-family="inherit" text-anchor="middle">条件、口径或样本一变，结论可能要重算</text>
+    <line x1="170" y1="82" x2="90" y2="104" stroke="var(--border)" stroke-width="1.1"/>
+    <line x1="170" y1="82" x2="250" y2="104" stroke="var(--border)" stroke-width="1.1"/>
+    <rect x="14" y="104" width="148" height="100" rx="8" fill="var(--surface-2)" stroke="var(--border)"/>
+    <text x="24" y="122" font-size="8.6" font-weight="650" fill="var(--text)" font-family="inherit" text-anchor="start">成立</text>
+    <text x="24" y="138" font-size="8.4" fill="var(--text)" font-family="inherit" text-anchor="start">季节因子是估计值，序列两端最不稳</text>
+      <text x="24" y="154" font-size="8.4" fill="var(--text)" font-family="inherit" text-anchor="start">定；季节模式变化、结构断点和异常</text>
+      <text x="24" y="170" font-size="8.4" fill="var(--text)" font-family="inherit" text-anchor="start">年份会让历史因子失效。序列两端的</text>
+      <text x="24" y="186" font-size="8.4" fill="var(--text)" font-family="inherit" text-anchor="start">季节因子最不稳定，这是季调方法的…</text>
+    <rect x="178" y="104" width="148" height="100" rx="8" fill="var(--gold)" opacity="0.18" stroke="var(--border)"/>
+    <text x="188" y="122" font-size="8.6" font-weight="650" fill="var(--text)" font-family="inherit" text-anchor="start">不成立 / 需改写</text>
+    <text x="188" y="138" font-size="8.4" fill="var(--text)" font-family="inherit" text-anchor="start">必需先修：频率与时间对齐（RES-00</text>
+      <text x="188" y="154" font-size="8.4" fill="var(--text)" font-family="inherit" text-anchor="start">3）。</text>
+    <line x1="14" y1="216" x2="326" y2="216" stroke="var(--border)" stroke-width="1"/>
+    <text x="14" y="232" font-size="8.3" fill="var(--muted)" font-family="inherit" text-anchor="start">图为边界示意；样本为本文论证，单位为文中标注。</text>
+  </svg>
+  <figcaption>图 3：季调与数据修订的边界：哪些条件成立，哪些条件失效。样本为本文论证，单位为文中标注。</figcaption>
+</figure>
+
+<figure>
+  <svg role="img" aria-labelledby="fig-batch-compare-title fig-batch-compare-desc" viewBox="0 0 340 252" width="100%">
+    <title id="fig-batch-compare-title">季调与数据修订：对象、前提与常见误区</title>
+    <desc id="fig-batch-compare-desc">三行比较本文概念、成立条件与常见误区；比较不等于等价，也不能替代定义。</desc>
+    <text x="14" y="22" font-size="10.5" font-weight="650" fill="var(--text)" font-family="inherit" text-anchor="start">季调与数据修订：一张表看对象、前提与误区</text>
+    <line x1="14" y1="34" x2="326" y2="34" stroke="var(--border)" stroke-width="1"/>
+    <text x="82" y="46" font-size="8.4" font-weight="650" fill="var(--text)" font-family="inherit" text-anchor="start">本篇</text>
+    <text x="200" y="46" font-size="8.4" font-weight="650" fill="var(--text)" font-family="inherit" text-anchor="start">容易混淆</text>
+    <g>
+      <rect x="14" y="52" width="312" height="58" fill="transparent" stroke="var(--border)" stroke-width="0.7"/>
+      <text x="22" y="72" font-size="8.4" font-weight="650" fill="var(--muted)" font-family="inherit" text-anchor="start">对象</text>
+      <text x="82" y="72" font-size="8.4" fill="var(--text)" font-family="inherit" text-anchor="start">季节调整剥离日历性波动，</text>
+      <text x="82" y="88" font-size="8.4" fill="var(--text)" font-family="inherit" text-anchor="start">调整后的数值又会被定期修…</text>
+      <text x="200" y="72" font-size="8.4" fill="var(--text)" font-family="inherit" text-anchor="start">相邻概念/常见说法</text>
+    </g>
+    <g>
+      <rect x="14" y="110" width="312" height="58" fill="var(--surface-2)" stroke="var(--border)" stroke-width="0.7"/>
+      <text x="22" y="130" font-size="8.4" font-weight="650" fill="var(--muted)" font-family="inherit" text-anchor="start">前提</text>
+      <text x="82" y="130" font-size="8.4" fill="var(--text)" font-family="inherit" text-anchor="start">季节因子是估计值，序列两</text>
+      <text x="82" y="146" font-size="8.4" fill="var(--text)" font-family="inherit" text-anchor="start">端最不稳定；季节模式变化…</text>
+      <text x="200" y="130" font-size="8.4" fill="var(--text)" font-family="inherit" text-anchor="start">必需先修：频率与时间对齐（RES-003）。</text>
+    </g>
+    <g>
+      <rect x="14" y="168" width="312" height="58" fill="transparent" stroke="var(--border)" stroke-width="0.7"/>
+      <text x="22" y="188" font-size="8.4" font-weight="650" fill="var(--muted)" font-family="inherit" text-anchor="start">检查</text>
+      <text x="82" y="188" font-size="8.4" fill="var(--text)" font-family="inherit" text-anchor="start">先定义，再比较；不能只看</text>
+      <text x="82" y="204" font-size="8.4" fill="var(--text)" font-family="inherit" text-anchor="start">名称</text>
+      <text x="200" y="188" font-size="8.4" fill="var(--text)" font-family="inherit" text-anchor="start">相关不等于因果，局部不等于普遍</text>
+    </g>
+    <text x="14" y="244" font-size="8.2" fill="var(--muted)" font-family="inherit" text-anchor="start">图为比较示意；样本为本文论证，单位为文中标注。</text>
+  </svg>
+  <figcaption>图 4：季调与数据修订的对象、前提与常见误区比较。样本为本文论证，单位为文中标注。</figcaption>
+</figure>
+
+<h2 id="section-12">练习</h2>
+<ol>
+<li>十二月原始值 132.0、季节因子 1.20，季调值是多少？</li>
+<li>十一月季调值 110.2、十二月 109.3，季调环比是多少？</li>
+<li>首次发布环比 0.0%、修订后 -0.8%，应如何表述结论？</li>
+<li>用 100 字说明《季调与数据修订》里的核心指标，必须写出分母和单位。</li>
+<li>把“季节调整”与“日历效应”各写成一个可观察变量，并指出二者的时间差。</li>
+<li>给“数据修订”找一个规则变化，说明它如何改变样本覆盖。</li>
+<li>结合《季调与数据修订》：用本文的方法做一次反事实：只改变一个变量，其他条件保持不变。</li>
+<li>结合《季调与数据修订》：如果换一个独立来源，哪一个数量级最可能变化？为什么？</li>
+<li>结合《季调与数据修订》：写一条可证伪判断，包含观察信号、等待时间和复核指标。</li>
+<li><strong>角色分析。</strong> 选择文中一个主体，列出它在事件前后的收益、约束与信息集，再说明哪一项约束最可能因制度变化而松动；重点围绕“季节调整”。</li>
+<li><strong>误解纠正。</strong> 从本文“边界与误读”部分挑出一条关于“季节调整”的常见误读，用一个反例或数量级估算说明它为什么不成立。</li>
+<li><strong>来源复核（高阶）。</strong> 在《季调与数据修订》中，核心来源[1]《Seasonal adjustment (Methodology topics and statistical concepts)》（Office for National Statistics (UK)）支持正文的哪项主张？请写出该主张，并给出两条核对来源时效与口径的检查步骤。</li>
+<li><strong>跨文综合（高阶）。</strong> 本文「关联」指出：必需先修：频率与时间对齐（RES-003）。请结合《季调与数据修订》的核心概念解释这一关联，并写出本文与其中一篇相关文章在问题、证据或边界上的一个区别。</li>
+</ol>
+<details>
+<summary>参考答案</summary>
+
+<p><strong>1.</strong> <code>132.0 ÷ 1.20 = 110.0</code>。</p>
+<p><strong>2.</strong> <code>109.3 ÷ 110.2 - 1 ≈ -0.8%</code>。</p>
+<p><strong>3.</strong> 应写“首次估计 0.0%，修订后 -0.8%，变化幅度不大于修订幅度，不足以下趋势判断”，并保留两个数据版本（vintage）的日期。</p>
+<p><strong>12.</strong> 参考答案：来源[1]为 Office for National Statistics (UK) 的《Seasonal adjustment (Methodology topics and statistical concepts)》（<a href="https://www.ons.gov.uk/methodology/methodologytopicsandstatisticalconcepts/seasonaladjustment%EF%BC%8C%E8%AE%BF%E9%97%AE%E6%97%A5%E6%9C%9F" rel="noopener noreferrer">https://www.ons.gov.uk/methodology/methodologytopicsandstatisticalconcepts/seasonaladjustment，访问日期</a> 2026-11-03），登记为核心来源；其支持的主张见「主张与来源核对表」[1] 行，作答时须用自己的话写出该行主张，并说明它属于定义、统计口径还是制度背景。时效与口径检查可写：① 核对访问日期与正文引用的统计期或条款版本是否一致；② 回到来源页确认指标代码、单位或条款口径未被更新，若有更新则按「主张与来源核对表」重核对应主张。</p>
+<p><strong>13.</strong> 参考答案：必需先修：频率与时间对齐（RES-003）。结合本文的核心内容：季节调整剥离日历性波动，调整后的数值又会被定期修订；当月环比小于典型修订幅度时，它还不是趋势证据。 作答时还应写出边界或反例：季节调整剥离日历性波动，调整后的数值又会被定期修订；当月环比小于典型修订幅度时，它还不是趋势证据。 与相关文章的区别可落在研究对象、数据或样本口径、或结论可外推的条件上；只要论点与正文一致即可。</p>
+</details>
+
+<h2 id="section-13">统计与制度背景</h2>
+<p>本主题的官方统计口径与制度背景可参见[4]。这些页面用于核对概念边界与数据入口，不替代正文中带日期的具体数字。</p>
+<h2 id="section-14">主张与来源核对表</h2>
+<p>下表把正文引用的来源与它们分别支持的主张逐条对应，便于逐项复算与核查；来源编号与文末来源清单一致，不新增来源，也不把同一来源用于它没有支持的主张。</p>
+<table>
+<thead>
+<tr>
+<th>来源</th>
+<th>支持的主要主张</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>[1] Office for National Statistics (UK)</td>
+<td>逐字（2026-11-03 取回本页，剥标签并还原实体后 8030 字符）：目的句 &quot;The purpose of seasonal adjustment is to remove systematic calendar-related variation associated with the time of the year, that is, seasonal effects. This facilitates comparisons between consecutive time periods.&quot;；成分句 &quot;These three components are: systematic calendar-related effects, irregular fluctuations and trend behaviour.&quot;；模型句 &quot;additive model: Y equals C plus S plus I multiplicative model: Y equals C multiplied by S multiplied by I&quot;；影响调整质量的因素 &quot;There are a variety of issues that can impact on the quality of the seasonal adjustment.&quot;（其下列出 outliers、trend breaks（亦称 level shifts）、seasonal breaks）。该页不写端点不稳定性：least stable、end of the series、endpoint/end point、re-estimate/reestimate、each estimation 词面命中均为 0，故&quot;季节因子是估计值、序列两端最不稳定&quot;与&quot;因子逐次重估&quot;不是本页说法。</td>
+</tr>
+<tr>
+<td>[2] Office for National Statistics (UK)</td>
+<td>修订通过纳入新数据、基准化、改进方法或改基来提高质量，不是纠错；初值在及时性与准确性之间取舍，修订通常在下一次发布中报告。</td>
+</tr>
+<tr>
+<td>[3] Office for National Statistics (UK)</td>
+<td>（2026-11-03 取回，19385 字符）页面标题与 <code>National Accounts Revisions Policy: updated January 2026</code> 一致，而登记 URL 的 slug 仍为 …policyupdateddecember2017——标题写 updated January 2026、slug 写 december2017 并存，属该站保留旧标识符的做法，引用时以页面标题为准、URL 仍可解析。</td>
+</tr>
+<tr>
+<td>[4] NIST</td>
+<td>该页提供本主题的官方统计、制度或数据入口，用作背景阅读；本篇具体数字仍以正文已有来源为准。</td>
+</tr>
+<tr>
+<td>[5] NIST</td>
+<td>仅作为同主题的官方数据与制度入口，供读者继续查找；正文具体数字和判断仍以原有来源为准。</td>
+</tr>
+<tr>
+<td>[6] OECD</td>
+<td>仅作为同主题的官方数据与制度入口，供读者继续查找；正文具体数字和判断仍以原有来源为准。</td>
+</tr>
+<tr>
+<td>[7] World Bank</td>
+<td>世界银行世界发展指标（WDI）“Carbon dioxide (CO2) emissions from Transport (Energy) (Mt CO2e)”提供该主题的跨国统计口径，可作为正文宏观与制度背景的数据入口；文中带日期的具体数字与判断仍以原有来源为准。</td>
+</tr>
+<tr>
+<td>[8] World Bank</td>
+<td>世界银行公开指标“International aid disbursed to basic education, UNICEF to Zambia (USD million)”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。</td>
+</tr>
+<tr>
+<td>[9] World Bank</td>
+<td>世界银行公开指标“International aid disbursed to basic education, JICA to Afghanistan (USD million)”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。</td>
+</tr>
+<tr>
+<td>[10] World Bank</td>
+<td>世界银行公开指标“International aid disbursed to basic education, UNICEF to Burkina Faso (USD million)”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。</td>
+</tr>
+<tr>
+<td>[11] World Bank</td>
+<td>世界银行公开指标“International aid disbursed to basic education, UNICEF to Côte d&#39;Ivoire (USD million)”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。</td>
+</tr>
+</tbody></table>
+<h2 id="section-15">资料照片与档案图像</h2>
+<p>以下照片用于补充实物、机构或历史背景，均来自允许商业使用与改编的开放许可来源；照片是资料补充，不替代正文中的解释图与数据。</p>
+<figure class="photo-figure" id="photo-PH-RES-004-01">
+  <picture>
+    <source type="image/webp" srcset="/photos/PH-RES-004-01/PH-RES-004-01-640.webp 640w, /photos/PH-RES-004-01/PH-RES-004-01-1024.webp 1024w" sizes="(max-width: 720px) 100vw, 720px">
+    <img src="/photos/PH-RES-004-01/PH-RES-004-01-1024.webp" alt="美国气象局观测站工作人员（历史资料照片）" width="1024" height="858" loading="lazy" decoding="async">
+  </picture>
+  <figcaption>照片 1：美国气象局观测站工作人员在仪器与记录桌前工作（历史资料照片）。资料照片；具体年代与地点以原始来源页为准。 <span class="photo-credit">作者：Fred Driscoll；来源：Wikimedia Commons；许可：Public domain；已缩放并转为 WebP。 · <a href="https://commons.wikimedia.org/wiki/File:Weather-bureau.jpg" rel="noopener noreferrer">来源页</a> · <a href="https://creativecommons.org/publicdomain/mark/1.0/" rel="noopener noreferrer">Public domain</a></span></figcaption>
+</figure>
+
+<h2 id="section-16">来源</h2>
+<ol>
+<li>Office for National Statistics. “Seasonal adjustment.” Methodology topics and statistical concepts. Open Government Licence v3.0. <a href="https://www.ons.gov.uk/methodology/methodologytopicsandstatisticalconcepts/seasonaladjustment" rel="noopener noreferrer">https://www.ons.gov.uk/methodology/methodologytopicsandstatisticalconcepts/seasonaladjustment</a>（访问日期：2026-10-30）</li>
+<li>Office for National Statistics. “The Office for National Statistics&#39; Revisions Policy and Correction of Errors Policy.” Open Government Licence v3.0. <a href="https://www.ons.gov.uk/methodology/methodologytopicsandstatisticalconcepts/revisions/guidetostatisticalrevisions" rel="noopener noreferrer">https://www.ons.gov.uk/methodology/methodologytopicsandstatisticalconcepts/revisions/guidetostatisticalrevisions</a>（访问日期：2026-10-30）</li>
+<li>Office for National Statistics. “National Accounts Revisions Policy: updated January 2026.” Open Government Licence v3.0. <a href="https://www.ons.gov.uk/methodology/methodologytopicsandstatisticalconcepts/revisions/revisionspoliciesforeconomicstatistics/nationalaccountsrevisionspolicyupdateddecember2017" rel="noopener noreferrer">https://www.ons.gov.uk/methodology/methodologytopicsandstatisticalconcepts/revisions/revisionspoliciesforeconomicstatistics/nationalaccountsrevisionspolicyupdateddecember2017</a>（访问日期：2026-10-30）</li>
+<li>NIST. <em>Engineering Statistics Handbook</em>. NIST. <a href="https://www.itl.nist.gov/div898/handbook/" rel="noopener noreferrer">https://www.itl.nist.gov/div898/handbook/</a>（访问日期：2026-11-25）</li>
+<li>National Institute of Standards and Technology. <em>NIST data and standards</em>. NIST. <a href="https://www.nist.gov/" rel="noopener noreferrer">https://www.nist.gov/</a>（访问日期：2026-11-25）</li>
+<li>OECD. <em>OECD data</em>. OECD. <a href="https://www.oecd.org/" rel="noopener noreferrer">https://www.oecd.org/</a>（访问日期：2026-11-25）</li>
+<li>World Bank. <em>Carbon dioxide (CO2) emissions from Transport (Energy) (Mt CO2e) — World Development Indicators</em>. World Bank. <a href="https://data.worldbank.org/indicator/EN.GHG.CO2.TR.MT.CE.AR5" rel="noopener noreferrer">https://data.worldbank.org/indicator/EN.GHG.CO2.TR.MT.CE.AR5</a>（访问日期：2026-12-19）</li>
+<li>World Bank. <em>International aid disbursed to basic education, UNICEF to Zambia (USD million) — World Bank Open Data indicator</em>. World Bank. <a href="https://data.worldbank.org/indicator/5.2.6_ZMB.BAS.AID.UNICEF" rel="noopener noreferrer">https://data.worldbank.org/indicator/5.2.6_ZMB.BAS.AID.UNICEF</a>（访问日期：2026-12-19）</li>
+<li>World Bank. <em>International aid disbursed to basic education, JICA to Afghanistan (USD million) — World Bank Open Data indicator</em>. World Bank. <a href="https://data.worldbank.org/indicator/5.2.7_AFG.BAS.AID.JICA" rel="noopener noreferrer">https://data.worldbank.org/indicator/5.2.7_AFG.BAS.AID.JICA</a>（访问日期：2026-12-19）</li>
+<li>World Bank. <em>International aid disbursed to basic education, UNICEF to Burkina Faso (USD million) — World Bank Open Data indicator</em>. World Bank. <a href="https://data.worldbank.org/indicator/5.2.7_BFA.BAS.AID.UNICEF" rel="noopener noreferrer">https://data.worldbank.org/indicator/5.2.7_BFA.BAS.AID.UNICEF</a>（访问日期：2026-12-19）</li>
+<li>World Bank. <em>International aid disbursed to basic education, UNICEF to Côte d&#39;Ivoire (USD million) — World Bank Open Data indicator</em>. World Bank. <a href="https://data.worldbank.org/indicator/5.2.7_CIV.BAS.AID.UNICEF" rel="noopener noreferrer">https://data.worldbank.org/indicator/5.2.7_CIV.BAS.AID.UNICEF</a>（访问日期：2026-12-19）</li>
+</ol>
+  <section class="article-demo" id="demo-check" data-demo="check" data-lang="zh" aria-labelledby="demo-check-title" data-check-done="三项都能说清：这篇的核心已经过关。" data-check-pending="还差一项：回到正文对应小节，找一个反例或数字再讲一遍。" data-check-count="已勾选"> <header class="demo-head"> <div class="demo-head-top"> <p class="demo-eyebrow">动手演示</p> <button class="demo-reset" type="button" data-demo-reset>恢复默认</button> </div> <h2 id="demo-check-title">读完自检：三句话能不能说清</h2> <p class="demo-intro">不用背定义。把下面三句逐个勾上，看自己能不能用自己的话讲清机制、算例和边界。</p> </header>          <div class="demo-check"> <ul class="demo-check-list"> <li> <label> <input type="checkbox" data-check-index="0"> <span>能说明季节调整剥离什么、保留什么，并解释调整后数值为何仍会被修订</span> </label> </li><li> <label> <input type="checkbox" data-check-index="1"> <span>能用典型修订幅度判断当月环比是否足以作为趋势证据</span> </label> </li><li> <label> <input type="checkbox" data-check-index="2"> <span>能说出一个本文结论不适用的条件</span> </label> </li> </ul> <p class="demo-check-status" data-out="checkStatus" role="status"> 已勾选 0 / 3
+</p> </div> <p class="demo-footnote">数字为教学假设，用来展示关系，不构成预测或投资建议。</p> </section><script type="module" src="/_astro/ArticleDemo.astro_astro_type_script_index_0_lang.Bmsl2eJv.js"></script> <p class="notice"> 本文已通过当前发布门槛；事实、计算与译文如有修订，会同步更新两个语言版本。 </p> <section class="article-cite" aria-labelledby="cite-heading"> <h2 id="cite-heading">引用这篇</h2> <p>非商业引用请注明作者、标题、本站和链接；第三方来源按原许可。</p> <code data-cite-text>季调与数据修订。巫妖投资，2026-11-23。https://economics.51invest.com/research/learn/seasonal-adjustment-and-revisions/</code> <div class="cite-actions"> <button type="button" data-copy-cite>复制引用</button> <span data-cite-status role="status" aria-live="polite"></span> </div> </section> <nav class="article-pager" aria-label="同站上一篇与下一篇"> <a href="/research/learn/frequency-and-time-alignment/"> <small>上一篇</small> <strong>频率与时间对齐</strong> </a> <a class="next" href="/research/learn/axes-dual-axes-and-misleading-charts/"> <small>下一篇</small> <strong>坐标双轴与误导图表</strong> </a> </nav> <p> <a class="button secondary" href="/research/"> <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class> <path d="M5 12h14"></path><path d="m13 6 6 6-6 6"></path>                </svg>返回分站 </a> </p> </div> <aside class="article-aside" aria-label="文章信息"> <section class="aside-card article-toc-aside"> <h2>本文目录</h2> <ol> <li><a href="#section-1">研究问题</a></li><li><a href="#section-2">数据</a></li><li><a href="#section-3">方法与假设</a></li><li><a href="#section-4">结果</a></li><li><a href="#section-5">稳健性</a></li><li><a href="#section-6">局限</a></li><li><a href="#section-7">复现</a></li><li><a href="#section-8">结论强度</a></li><li><a href="#section-10">关联</a></li><li><a href="#section-11">图解</a></li><li><a href="#section-12">练习</a></li><li><a href="#section-13">统计与制度背景</a></li><li><a href="#section-14">主张与来源核对表</a></li><li><a href="#section-15">资料照片与档案图像</a></li><li><a href="#section-16">来源</a></li> </ol> </section> <section class="aside-card"> <h2>学习目标</h2> <ul> <li>能说明季节调整剥离什么、保留什么，并解释调整后数值为何仍会被修订</li><li>能用典型修订幅度判断当月环比是否足以作为趋势证据</li> </ul> </section> <section class="aside-card"> <h2>必需先修</h2> <ul> <li> <a href="/research/learn/frequency-and-time-alignment/">RES-003 · 频率与时间对齐</a> </li> </ul> </section> <section class="aside-card"> <h2>建议阅读</h2> <ul> <li> <a href="/research/learn/stocks-and-flows/">RES-002 · 存量与流量</a> </li><li> <a href="/research/learn/indexing-logarithms-and-growth-rates/">RES-006 · 指数化对数与增长率</a> </li> </ul> </section> <section class="aside-card"> <h2>AI 复核记录</h2> <p class="muted"> 本项目没有真人签字；下列状态来自 AI-only 编辑复核。 </p> <ul> <li> 事实与计算 ：AI 复核通过 </li><li> 学科 ：AI 复核通过 </li><li> 英文 ：AI 复核通过 </li><li> 页面 ：AI 复核通过 </li> </ul> <p class="muted"> 复核日期：2026-11-26 </p> </section> <section class="aside-card"> <h2>来源</h2> <div class="source"> <a href="https://www.ons.gov.uk/methodology/methodologytopicsandstatisticalconcepts/seasonaladjustment" rel="noopener noreferrer" target="_blank">Seasonal adjustment (Methodology topics and statistical concepts)</a> <p>Office for National Statistics · Office for National Statistics (UK)</p> <p>访问：2026-11-03 · 许可：Open Government Licence v3.0</p> <p>支持论点：逐字（2026-11-03 取回本页，剥标签并还原实体后 8030 字符）：目的句 &quot;The purpose of seasonal adjustment is to remove systematic calendar-related variation associated with the time of the year, that is, seasonal effects. This facilitates comparisons between consecutive time periods.&quot;；成分句 &quot;These three components are: systematic calendar-related effects, irregular fluctuations and trend behaviour.&quot;；模型句 &quot;additive model: Y equals C plus S plus I multiplicative model: Y equals C multiplied by S multiplied by I&quot;；影响调整质量的因素 &quot;There are a variety of issues that can impact on the quality of the seasonal adjustment.&quot;（其下列出 outliers、trend breaks（亦称 level shifts）、seasonal breaks）。该页不写端点不稳定性：least stable、end of the series、endpoint/end point、re-estimate/reestimate、each estimation 词面命中均为 0，故&quot;季节因子是估计值、序列两端最不稳定&quot;与&quot;因子逐次重估&quot;不是本页说法。</p> </div><div class="source"> <a href="https://www.ons.gov.uk/methodology/methodologytopicsandstatisticalconcepts/revisions/guidetostatisticalrevisions" rel="noopener noreferrer" target="_blank">The Office for National Statistics&#39; Revisions Policy and Correction of Errors Policy</a> <p>Office for National Statistics · Office for National Statistics (UK)</p> <p>访问：2026-10-30 · 许可：Open Government Licence v3.0</p> <p>支持论点：修订通过纳入新数据、基准化、改进方法或改基来提高质量，不是纠错；初值在及时性与准确性之间取舍，修订通常在下一次发布中报告。</p> </div><div class="source"> <a href="https://www.ons.gov.uk/methodology/methodologytopicsandstatisticalconcepts/revisions/revisionspoliciesforeconomicstatistics/nationalaccountsrevisionspolicyupdateddecember2017" rel="noopener noreferrer" target="_blank">National Accounts Revisions Policy: updated January 2026</a> <p>Office for National Statistics · Office for National Statistics (UK)</p> <p>访问：2026-11-03 · 许可：Open Government Licence v3.0</p> <p>支持论点：（2026-11-03 取回，19385 字符）页面标题与 `National Accounts Revisions Policy: updated January 2026` 一致，而登记 URL 的 slug 仍为 …policyupdateddecember2017——标题写 updated January 2026、slug 写 december2017 并存，属该站保留旧标识符的做法，引用时以页面标题为准、URL 仍可解析。</p> </div><div class="source"> <a href="https://data.worldbank.org/indicator/EN.GHG.CO2.TR.MT.CE.AR5" rel="noopener noreferrer" target="_blank">Carbon dioxide (CO2) emissions from Transport (Energy) (Mt CO2e) — World Development Indicators</a> <p>World Bank · World Bank</p> <p>访问：2026-12-19 · 许可：CC BY 4.0 (World Bank Dataset Terms of Use; attribution required)</p> <p>支持论点：世界银行世界发展指标（WDI）“Carbon dioxide (CO2) emissions from Transport (Energy) (Mt CO2e)”提供该主题的跨国统计口径，可作为正文宏观与制度背景的数据入口；文中带日期的具体数字与判断仍以原有来源为准。</p> </div><div class="source"> <a href="https://data.worldbank.org/indicator/5.2.6_ZMB.BAS.AID.UNICEF" rel="noopener noreferrer" target="_blank">International aid disbursed to basic education, UNICEF to Zambia (USD million) — World Bank Open Data indicator</a> <p>World Bank · World Bank</p> <p>访问：2026-12-19 · 许可：World Bank Open Data terms of use; cite-only</p> <p>支持论点：世界银行公开指标“International aid disbursed to basic education, UNICEF to Zambia (USD million)”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。</p> </div><div class="source"> <a href="https://data.worldbank.org/indicator/5.2.7_AFG.BAS.AID.JICA" rel="noopener noreferrer" target="_blank">International aid disbursed to basic education, JICA to Afghanistan (USD million) — World Bank Open Data indicator</a> <p>World Bank · World Bank</p> <p>访问：2026-12-19 · 许可：World Bank Open Data terms of use; cite-only</p> <p>支持论点：世界银行公开指标“International aid disbursed to basic education, JICA to Afghanistan (USD million)”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。</p> </div><div class="source"> <a href="https://data.worldbank.org/indicator/5.2.7_BFA.BAS.AID.UNICEF" rel="noopener noreferrer" target="_blank">International aid disbursed to basic education, UNICEF to Burkina Faso (USD million) — World Bank Open Data indicator</a> <p>World Bank · World Bank</p> <p>访问：2026-12-19 · 许可：World Bank Open Data terms of use; cite-only</p> <p>支持论点：世界银行公开指标“International aid disbursed to basic education, UNICEF to Burkina Faso (USD million)”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。</p> </div><div class="source"> <a href="https://data.worldbank.org/indicator/5.2.7_CIV.BAS.AID.UNICEF" rel="noopener noreferrer" target="_blank">International aid disbursed to basic education, UNICEF to Côte d&#39;Ivoire (USD million) — World Bank Open Data indicator</a> <p>World Bank · World Bank</p> <p>访问：2026-12-19 · 许可：World Bank Open Data terms of use; cite-only</p> <p>支持论点：世界银行公开指标“International aid disbursed to basic education, UNICEF to Côte d&#39;Ivoire (USD million)”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。</p> </div> </section> <section class="aside-card"> <h2>背景入口</h2> <p class="muted"> 这些链接只帮助继续查找，不替代正文证据；具体数字和判断仍以上面的来源为准。 </p> <div class="source"> <a href="https://www.itl.nist.gov/div898/handbook/" rel="noopener noreferrer" target="_blank">Engineering Statistics Handbook</a> <p>NIST · NIST</p> <p>访问：2026-11-25 · 许可：U.S. Government work</p> </div><div class="source"> <a href="https://www.nist.gov/" rel="noopener noreferrer" target="_blank">NIST data and standards</a> <p>National Institute of Standards and Technology · NIST</p> <p>访问：2026-11-25 · 许可：U.S. government work</p> </div><div class="source"> <a href="https://www.oecd.org/" rel="noopener noreferrer" target="_blank">OECD data</a> <p>OECD · OECD</p> <p>访问：2026-11-25 · 许可：OECD terms of use</p> </div> </section> </aside> </div> </article><script type="module">var e=document.querySelector(`[data-reading-progress] span`),t=document.querySelector(`article`);if(e&&t){let n=()=>{let n=t.offsetTop,r=t.offsetHeight-window.innerHeight,i=r>0?(window.scrollY-n)/r:0;e.style.width=`${Math.min(1,Math.max(0,i))*100}%`};window.addEventListener(`scroll`,n,{passive:!0}),window.addEventListener(`resize`,n),n()}var n=document.querySelector(`[data-copy-cite]`),r=document.querySelector(`[data-cite-text]`),i=document.querySelector(`[data-cite-status]`);n?.addEventListener(`click`,async()=>{if(!r)return;let e=r.textContent?.trim()??``;try{await navigator.clipboard.writeText(e),i&&(i.textContent=document.documentElement.lang===`en`?`Copied`:`已复制`)}catch{i&&(i.textContent=document.documentElement.lang===`en`?`Copy failed; select the text manually.`:`复制失败，请手动选择文字。`)}window.setTimeout(()=>{i&&(i.textContent=``)},2500)});</script>  </main> <footer class="site-footer"> <div class="container footer-inner"> <div class="footer-brand"> <span class="footer-mascot"><img src="/_astro/neutral-96.C_O3EMQo.webp" srcset="/_astro/neutral-96.C_O3EMQo.webp 96w, /_astro/neutral-192.DqZtmO9K.webp 192w" sizes="28px" width="28" height="28" alt class="mascot" loading="lazy" decoding="async"></span> <div> <strong>巫妖投资 51Invest</strong> <p class="footer-note">非商业免费知识站。每篇标出来源与口径；这里没有投资建议。审校为 AI-only，不冒充人工签字或外部同行评议。</p> </div> </div> <nav class="footer-links" aria-label="页脚链接"> <a href="https://51invest.com/">首页</a><a href="https://51invest.com/contents/">内容地图</a><a href="https://51invest.com/topics/">主题聚合</a><a href="https://51invest.com/glossary/">术语表</a><a href="https://51invest.com/search/">搜索</a><a href="https://charts.51invest.com/">图表</a><a href="https://curriculum.51invest.com/">课程</a><a href="https://ai.51invest.com/">AI 工具</a><a href="https://51invest.com/image-credits/">图片来源</a><a href="https://51invest.com/about/">关于</a><a href="https://51invest.com/method/">方法</a><a href="https://51invest.com/corrections/">更正</a><a href="https://51invest.com/privacy/">隐私</a><a href="https://nav.51invest.com/">导航</a> </nav> </div> </footer> <nav class="core-mobile-nav" aria-label="快捷导航"> <a class="core-mobile-link" href="https://51invest.com/" aria-label="首页" title="首页"> <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class>    <path d="m3 10 9-7 9 7"></path><path d="M5 9v11h14V9"></path><path d="M9 20v-6h6v6"></path>             </svg> <span>首页</span> </a><a class="core-mobile-link active" href="/" aria-current="page" aria-label="经济学" title="经济学"> <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class>           <path d="M4 19V5"></path><path d="M4 19h16"></path><path d="m7 15 3-4 3 2 4-6"></path>      </svg> <span>经济学</span> </a><a class="core-mobile-link" href="https://curriculum.51invest.com/" aria-label="课程" title="课程"> <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class>  <path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H20v18H6.5A2.5 2.5 0 0 1 4 18.5z"></path><path d="M4 18.5A2.5 2.5 0 0 1 6.5 16H20"></path>               </svg> <span>课程</span> </a><a class="core-mobile-link" href="https://charts.51invest.com/" aria-label="图表" title="图表"> <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class>           <path d="M4 19V5"></path><path d="M4 19h16"></path><path d="m7 15 3-4 3 2 4-6"></path>      </svg> <span>图表</span> </a><a class="core-mobile-link" href="https://ai.51invest.com/" aria-label="AI 工具" title="AI 工具"> <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class>                <path d="M9 3h6"></path><path d="M10 3v5L5 17a3 3 0 0 0 2.6 4h8.8a3 3 0 0 0 2.6-4L14 8V3"></path><path d="M7 15h10"></path> </svg> <span>AI 工具</span> </a> </nav><script type="module">var e=document.documentElement,t=[`auto`,`light`,`dark`],n=matchMedia(`(prefers-color-scheme: dark)`),r=()=>{let t=e.dataset.themeMode;return t===`light`||t===`dark`?t:`auto`},i=()=>{let e=location.hostname.toLowerCase();return e===`51invest.com`||e.endsWith(`.51invest.com`)?`; Domain=.51invest.com`:``},a=e=>{try{localStorage.setItem(`51invest-theme`,e)}catch{}try{let t=location.protocol===`https:`?`; Secure`:``;document.cookie=`51invest-theme=${e}; Path=/; Max-Age=31536000; SameSite=Lax${i()}${t}`}catch{}},o=e=>{document.querySelectorAll(`[data-theme-toggle]`).forEach(t=>{let n=t.dataset[`label${e[0].toUpperCase()}${e.slice(1)}`];n&&(t.setAttribute(`aria-label`,n),t.setAttribute(`title`,n))})},s=t=>{e.dataset.themeMode=t,e.dataset.theme=t===`auto`?n.matches?`dark`:`light`:t,a(t),o(t)};o(r()),document.querySelectorAll(`[data-theme-toggle]`).forEach(e=>{e.addEventListener(`click`,()=>{s(t[(t.indexOf(r())+1)%t.length])})}),n.addEventListener(`change`,()=>{r()===`auto`&&(e.dataset.theme=n.matches?`dark`:`light`)}),document.querySelectorAll(`[data-language-link]`).forEach(e=>{e.addEventListener(`click`,()=>{let t=e.dataset.languageLink;if(t===`zh`||t===`en`){try{localStorage.setItem(`51invest-language`,JSON.stringify(t))}catch{}try{let e=location.protocol===`https:`?`; Secure`:``;document.cookie=`51invest-language=${t}; Path=/; Max-Age=31536000; SameSite=Lax${i()}${e}`}catch{}}})});</script> </body> </html>

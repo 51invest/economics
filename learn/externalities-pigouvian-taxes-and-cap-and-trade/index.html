@@ -1,0 +1,369 @@
+<!DOCTYPE html><html lang="zh-CN" data-theme="light" data-theme-mode="auto"> <head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="color-scheme" content="light dark"><title>外部性、庇古税与总量控制：价格工具何时有效 · 巫妖投资</title><meta name="description" content="外部性让私人成本漏掉社会成本，庇古税用价格把损害装回决策，总量控制则直接限制排放数量。两种工具都能纠正过度生产，但价格确定性与数量确定性不能同时保证；损害测度、泄漏和交易成本决定它们何时有效。"><meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' 'wasm-unsafe-eval'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: https:; font-src 'self' data:; connect-src 'self'; worker-src 'self' blob:; object-src 'none'; base-uri 'self'; form-action 'self'"><meta name="referrer" content="strict-origin-when-cross-origin"><link rel="canonical" href="https://economics.51invest.com/learn/externalities-pigouvian-taxes-and-cap-and-trade/"><link rel="alternate" hreflang="zh-CN" href="https://economics.51invest.com/learn/externalities-pigouvian-taxes-and-cap-and-trade/" />
+    <link rel="alternate" hreflang="en" href="https://economics.51invest.com/en/learn/externalities-pigouvian-taxes-and-cap-and-trade/" />
+    <link rel="alternate" hreflang="x-default" href="https://economics.51invest.com/learn/externalities-pigouvian-taxes-and-cap-and-trade/" /><link rel="alternate" type="application/rss+xml" title="巫妖投资 RSS" href="https://51invest.com/rss.xml"><meta property="og:site_name" content="51invest"><meta property="og:type" content="article"><meta property="og:title" content="外部性、庇古税与总量控制：价格工具何时有效 · 巫妖投资"><meta property="og:description" content="外部性让私人成本漏掉社会成本，庇古税用价格把损害装回决策，总量控制则直接限制排放数量。两种工具都能纠正过度生产，但价格确定性与数量确定性不能同时保证；损害测度、泄漏和交易成本决定它们何时有效。"><meta property="og:url" content="https://economics.51invest.com/learn/externalities-pigouvian-taxes-and-cap-and-trade/"><meta property="og:image" content="https://51invest.com/_astro/economics.CtuIt7tu.png"><meta property="og:locale" content="zh_CN"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="外部性、庇古税与总量控制：价格工具何时有效 · 巫妖投资"><meta name="twitter:description" content="外部性让私人成本漏掉社会成本，庇古税用价格把损害装回决策，总量控制则直接限制排放数量。两种工具都能纠正过度生产，但价格确定性与数量确定性不能同时保证；损害测度、泄漏和交易成本决定它们何时有效。"><meta name="twitter:image" content="https://51invest.com/_astro/economics.CtuIt7tu.png"><meta property="article:published_time" content="2026-11-23"><meta property="article:modified_time" content="2026-12-21"><meta property="article:section" content="概念"><script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Article","headline":"外部性、庇古税与总量控制：价格工具何时有效","description":"外部性让私人成本漏掉社会成本，庇古税用价格把损害装回决策，总量控制则直接限制排放数量。两种工具都能纠正过度生产，但价格确定性与数量确定性不能同时保证；损害测度、泄漏和交易成本决定它们何时有效。","inLanguage":"zh-CN","mainEntityOfPage":"https://economics.51invest.com/learn/externalities-pigouvian-taxes-and-cap-and-trade/","datePublished":"2026-11-23","dateModified":"2026-12-21","articleSection":"概念","author":{"@type":"Organization","name":"51invest AI 编辑部","url":"https://51invest.com/"},"publisher":{"@type":"Organization","name":"51invest","url":"https://51invest.com/","logo":{"@type":"ImageObject","url":"https://51invest.com/_astro/neutral-256.BHYlj1ou.png"}},"image":["https://51invest.com/_astro/neutral-256.BHYlj1ou.png"]},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"首页","item":"https://51invest.com/"},{"@type":"ListItem","position":2,"name":"经济学","item":"https://economics.51invest.com/"},{"@type":"ListItem","position":3,"name":"外部性、庇古税与总量控制：价格工具何时有效","item":"https://economics.51invest.com/learn/externalities-pigouvian-taxes-and-cap-and-trade/"}]}]}</script><link rel="icon" type="image/png" href="/_astro/neutral-128.BcBM7PSp.png"><script>
+  (() => {
+    const root = document.documentElement;
+    const readCookie = key => {
+      try {
+        return document.cookie.split('; ').find(value => value.startsWith(`51invest-${key}=`))?.split('=').slice(1).join('=') ?? null;
+      } catch {
+        return null;
+      }
+    };
+    const readLocal = key => {
+      try {
+        return localStorage.getItem(`51invest-${key}`);
+      } catch {
+        return null;
+      }
+    };
+    const storedTheme = readCookie('theme') || readLocal('theme');
+    const mode = ['light', 'dark', 'auto'].includes(storedTheme) ? storedTheme : 'auto';
+    const media = matchMedia('(prefers-color-scheme: dark)');
+    const apply = () => {
+      root.dataset.theme = mode === 'auto' ? (media.matches ? 'dark' : 'light') : mode;
+      root.dataset.themeMode = mode;
+    };
+    apply();
+    media.addEventListener('change', () => {
+      if (root.dataset.themeMode === 'auto') apply();
+    });
+    // Cross-subdomain language preference: on a site root, honour the shared
+    // English preference once; explicit /en/ links and the language switch keep working.
+    try {
+      const storedLanguage = readCookie('language');
+      if (storedLanguage === 'en' && location.pathname === '/' && !location.search.includes('noredirect')) {
+        location.replace(`/en/${location.search}${location.hash}`);
+      }
+    } catch {
+      /* Navigation must never fail because storage is unavailable. */
+    }
+  })();
+</script><script>
+      (() => {
+        const host = location.hostname;
+        if (host === 'www.51invest.com' || (host === '51invest.com' && location.protocol === 'http:')) {
+          location.replace(`https://51invest.com/${location.pathname}${location.search}${location.hash}`);
+        }
+      })();
+    </script><link rel="stylesheet" href="/_astro/Base.wLBjlFPc.css"></head> <body>  <a class="skip-link" href="#main">跳到正文</a> <header class="site-header"> <div class="container core-header-inner"> <a class="brand" href="/" aria-label="经济学与研究方法 · 51Invest"> <span class="brand-mascot"><img src="/_astro/neutral-96.C_O3EMQo.webp" srcset="/_astro/neutral-96.C_O3EMQo.webp 96w, /_astro/neutral-192.DqZtmO9K.webp 192w" sizes="34px" width="34" height="34" alt class="mascot" loading="eager" fetchpriority="high" decoding="async"></span> <span class="brand-copy"> <span class="brand-name">经济学与研究方法</span> <span class="brand-caption">51INVEST</span> </span> </a> <nav class="core-desktop-nav" aria-label="全站导航"> <a class="core-nav-link" href="https://51invest.com/"> 首页 </a><a class="core-nav-link active" href="/" aria-current="page"> 经济学 </a><a class="core-nav-link" href="https://finance.51invest.com/"> 金融 </a><a class="core-nav-link" href="https://invest.51invest.com/"> 投资 </a><a class="core-nav-link" href="https://history.51invest.com/"> 历史 </a><a class="core-nav-link" href="https://curriculum.51invest.com/"> 课程 </a><a class="core-nav-link" href="https://charts.51invest.com/"> 图表 </a><a class="core-nav-link" href="https://ai.51invest.com/"> AI 工具 </a><a class="core-nav-link" href="https://nav.51invest.com/"> 导航 </a> </nav> <div class="core-header-tools"> <a class="icon-button" href="/en/learn/externalities-pigouvian-taxes-and-cap-and-trade/" hreflang="en" lang="en" data-language-link="en" aria-label="Switch to English" title="Switch to English"> <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class>     <path d="M4 5h10"></path><path d="M9 3v2"></path><path d="M6 5c0 5 3 8 8 9"></path><path d="M12 11c-1 4-4 7-8 8"></path><path d="m14 20 4-10 4 10"></path><path d="M15.5 17h5"></path>            </svg> <span>EN</span> </a> <button class="icon-button theme-button" type="button" data-theme-toggle aria-label="切换主题" title="切换主题" data-label-auto="主题：跟随系统" data-label-light="主题：浅色" data-label-dark="主题：深色"> <span class="theme-icon" data-theme-icon="auto"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class>        <circle cx="12" cy="12" r="8.5"></circle><path d="M12 3.5v17"></path><path d="M12 7a5 5 0 0 1 0 10" fill="currentColor" stroke="none"></path>         </svg></span> <span class="theme-icon" data-theme-icon="light"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class>       <circle cx="12" cy="12" r="4"></circle><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"></path>          </svg></span> <span class="theme-icon" data-theme-icon="dark"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class>      <path d="M21 12.8A8.5 8.5 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8Z"></path>           </svg></span> <span class="theme-text" data-theme-text="auto">自动</span> <span class="theme-text" data-theme-text="light">浅色</span> <span class="theme-text" data-theme-text="dark">深色</span> </button> </div> </div> </header> <main id="main" class="site-main" data-pagefind-body>  <div class="reading-progress" data-reading-progress aria-hidden="true"><span></span></div> <div class="container"> <nav class="breadcrumbs" aria-label="Breadcrumb"> <a href="https://51invest.com/" data-main-home>首页</a> <span class="sep">/</span> <a href="/">经济学</a> <span class="sep">/</span> <span aria-current="page">外部性、庇古税与总量控制：价格工具何时有效</span> </nav> </div> <article> <header class="article-header"> <div class="container"> <span class="article-type">概念</span> <h1 class="article-title">外部性、庇古税与总量控制：价格工具何时有效</h1> <p class="article-summary">外部性让私人成本漏掉社会成本，庇古税用价格把损害装回决策，总量控制则直接限制排放数量。两种工具都能纠正过度生产，但价格确定性与数量确定性不能同时保证；损害测度、泄漏和交易成本决定它们何时有效。</p>  <div class="meta-grid"> <div class="meta-item"><span>模块</span><strong>ECO-M06 · 福利与市场失灵</strong></div> <div class="meta-item"><span>层级</span><strong>入门</strong></div> <div class="meta-item"><span>阅读</span><strong>13 分钟 · 13 节</strong></div> </div> <p class="demo-jump"> <a href="#demo-check"> 这篇有一个可以动手操作的演示 <span aria-hidden="true">↓</span> </a> </p> </div> </header> <div class="container article-layout"> <div class="article-body"> <div class="article-toc-mobile"> <details> <summary>本文目录 · 13 节</summary> <ol> <li><a href="#section-1">定义</a></li><li><a href="#section-2">直觉</a></li><li><a href="#section-3">正式表达</a></li><li><a href="#section-4">适用条件</a></li><li><a href="#section-5">例子与计算</a></li><li><a href="#section-6">图表</a></li><li><a href="#section-7">常见误解</a></li><li><a href="#section-8">关联</a></li><li><a href="#section-9">练习</a></li><li><a href="#section-10">统计与制度背景</a></li><li><a href="#section-11">资料照片与档案图像</a></li><li><a href="#section-12">主张与来源核对表</a></li><li><a href="#section-13">来源</a></li> </ol> </details> </div> <blockquote>
+<p>读完这一篇，你能用边际外部损害给庇古税定一个起点，比较税收与可交易许可证在不确定下的差别，并判断“给污染定价”在哪些情形下反而失效。</p>
+</blockquote>
+<h2 id="section-1">定义</h2>
+<p><strong>外部性</strong>（externality）指一项活动对第三方造成成本或收益，却没有通过价格结算。负外部性让私人边际成本低于社会边际成本，市场因此生产过多[1]。<strong>庇古税</strong>（Pigouvian tax）是按单位外部损害征收的矫正税，目标是让私人成本重新包含社会成本。<strong>总量控制与交易</strong>（cap-and-trade）先设定排放上限，再让受管制主体交易许可证；价格由稀缺程度决定，而不是由税务机关直接设定[2]。</p>
+<p>本文把“价格工具”指为两类：一是直接给损害定价的税，二是通过许可证数量间接定价的排放权。两者都不是“让企业多交钱”这么简单，它们改变的是边际决策：多生产一单位，企业要多承担多少社会成本。</p>
+<h2 id="section-2">直觉</h2>
+<p>一家工厂每年排放 10 万吨二氧化碳，每吨造成 40 元损害，但排放本身不花钱。工厂只看到燃料、设备和人工，看不到这 400 万元外部损害，于是产量和排放都高于社会最优。</p>
+<p>如果政府按每吨 40 元征税，工厂每多排一吨就多付 40 元。它有三种选择：少排、换工艺、继续排并交税。只要减排成本低于 40 元，减排就比交税便宜；高于 40 元，交税更便宜。税率把“社会愿意为少一吨损害付多少钱”变成企业的边际价格。</p>
+<p>总量控制走另一条路：政府直接发 6 万吨许可证，工厂只能排放这么多。许可证不够时，减排成本低的工厂先减，成本高的工厂买许可证。许可证价格最后会落在“完成最后一吨减排要花多少钱”附近[2]。税先定价格、数量由企业反应决定；上限先定数量、价格由市场竞价决定。</p>
+<h2 id="section-3">正式表达</h2>
+<p>设私人边际成本为 <code>MPC</code>，边际外部损害为 <code>MEC</code>，社会边际成本为：</p>
+<p><code>MSC = MPC + MEC</code></p>
+<p>没有矫正时，企业按 <code>MPC = 价格</code> 决策，产量高于 <code>MSC = 价格</code> 时的社会最优产量。庇古税 <code>t</code> 的最优起点是目标产量处的边际外部损害：</p>
+<p><code>t* = MEC(Q*)</code></p>
+<p>如果边际损害随排放上升，<code>t*</code> 不是固定常数；用一个固定税率只在某一目标区间内接近最优。总量控制把 <code>Q</code> 直接限制在 <code>Q_cap</code>，许可证价格 <code>p</code> 在竞争性市场中接近边际减排成本：</p>
+<p><code>p ≈ MAC(Q_cap)</code></p>
+<p>其中 <code>MAC</code> 是边际减排成本。税收收入为 <code>t × Q</code>，许可证拍卖收入为 <code>p × Q_cap</code>；如果许可证免费发放，收入归持有者而不是政府，但数量约束仍然存在。损害估计本身也不是唯一数字：EPA 的说明显示，社会成本取决于贴现率、损害函数和排放情景[3]。</p>
+<p>不确定性下有一个关键区别：如果边际损害比边际减排成本更陡，数量工具更接近最优；如果边际减排成本更陡，价格工具更接近最优。这就是价格工具与数量工具不能互相替代的原因，也是“先算损害还是先算成本”的实践分歧。</p>
+<h2 id="section-4">适用条件</h2>
+<ol>
+<li><strong>损害能被测度并按单位表达。</strong> 庇古税要求知道每吨污染的大致边际损害；如果损害是阈值型、非线性的，固定税率可能严重偏离。</li>
+<li><strong>边际损害相对稳定。</strong> 税率一旦设定，企业会按它调整；损害随地点、时段、暴露人群变化很大时，统一税率会错配。</li>
+<li><strong>排放点可界定、可计量。</strong> 点源排放适合税收或许可证；农业面源、交通拥堵等非点源，计量和执法成本可能高于收益。</li>
+<li><strong>泄漏可控。</strong> 如果高污染生产转移到未管制地区，全球排放未必下降；边境调节、覆盖范围和跨区协议决定政策是否真的减少总损害。</li>
+<li><strong>交易成本不吞掉节省。</strong> 许可证市场需要登记、核查、处罚和二级市场；参与主体太少时，市场势力会压低或抬高价格。</li>
+<li><strong>收入使用有交代。</strong> 税收或拍卖收入可以降低其他扭曲税、直接返还或用于治理；不同的使用方式改变分配结果，但不改变边际减排激励。</li>
+</ol>
+<h2 id="section-5">例子与计算</h2>
+<p>假设某厂年排放 10 万吨二氧化碳，边际外部损害为 40 元/吨。减排选项如下（教学假设）：</p>
+<table>
+<thead>
+<tr>
+<th align="right">减排量（万吨）</th>
+<th align="right">边际减排成本（元/吨）</th>
+<th align="right">累计减排成本（万元）</th>
+</tr>
+</thead>
+<tbody><tr>
+<td align="right">0–2</td>
+<td align="right">20</td>
+<td align="right">40</td>
+</tr>
+<tr>
+<td align="right">2–4</td>
+<td align="right">40</td>
+<td align="right">80</td>
+</tr>
+<tr>
+<td align="right">4–6</td>
+<td align="right">60</td>
+<td align="right">120</td>
+</tr>
+<tr>
+<td align="right">6–8</td>
+<td align="right">90</td>
+<td align="right">180</td>
+</tr>
+</tbody></table>
+<p>没有政策时，排放 10 万吨，外部损害为 <code>40 × 10 万 = 400 万元</code>，减排成本为 0。</p>
+<p>征 40 元/吨的庇古税后，工厂会减排前 4 万吨：前 2 万吨减排成本 20 元低于税，后 2 万吨等于税，继续减排不亏；第 5–6 万吨成本 60 元高于税，工厂宁愿交税。排放降到 6 万吨，缴税 <code>40 × 6 万 = 240 万元</code>，减排成本 <code>20 × 2 万 + 40 × 2 万 = 120 万元</code>。社会成本是减排成本加外部损害：<code>120 + 40 × 6 万 = 360 万元</code>，低于无政策时的 400 万元。</p>
+<p>总量控制设上限 6 万吨，边际减排成本落在 40 元/吨，许可证价格约为 40 元；减排量和社会成本与 40 元税相同。若上限收紧到 4 万吨，最后 2 万吨的减排成本是 60 元，许可证价格升到 60 元；减排成本变为 <code>40 + 80 + 120 = 240 万元</code>，外部损害 <code>40 × 4 万 = 160 万元</code>，社会成本 400 万元。上限过紧，边际减排成本超过边际损害，社会为最后 2 万吨付出了高于损害的价格。</p>
+<p>反过来，如果实际上边际损害是 60 元而不是 40 元，40 元税会少减排 2 万吨，而 4 万吨上限刚好接近最优。这个例子说明：谁更接近最优，取决于真实损害曲线和减排成本曲线，而不是工具名称。</p>
+<p>以上均为教学假设，不是真实企业或真实碳市场数据。</p>
+<h2 id="section-6">图表</h2>
+<figure>
+  <svg role="img" aria-labelledby="fig-ext-mech-title fig-ext-mech-desc" viewBox="0 0 460 300" width="100%">
+    <title id="fig-ext-mech-title">外部性从私人成本漏损到政策矫正的机制</title>
+    <desc id="fig-ext-mech-desc">工厂排放 10 万吨，每吨外部损害 40 元，私人账本漏掉 400 万元；庇古税 40 元/吨或许可证上限 6 万吨把边际损害装回决策，排放降到 6 万吨。图为教学示意，不是真实企业数据。</desc>
+    <rect x="16" y="52" width="124" height="96" rx="8" fill="var(--surface)" stroke="var(--border)"></rect>
+    <text x="30" y="76" font-size="11" font-weight="650" fill="var(--text)" font-family="inherit">排放 10 万吨</text>
+    <text x="30" y="98" font-size="10" fill="var(--muted)" font-family="inherit">燃料、设备、人工</text>
+    <text x="30" y="118" font-size="10" fill="var(--muted)" font-family="inherit">私人成本看不到损害</text>
+    <rect x="168" y="52" width="124" height="96" rx="8" fill="var(--surface-2)" stroke="var(--border)"></rect>
+    <text x="182" y="76" font-size="11" font-weight="650" fill="var(--text)" font-family="inherit">外部损害 400 万元</text>
+    <text x="182" y="98" font-size="10" fill="var(--muted)" font-family="inherit">40 元/吨 × 10 万吨</text>
+    <text x="182" y="118" font-size="10" fill="var(--muted)" font-family="inherit">第三方承担，不进价格</text>
+    <rect x="320" y="52" width="124" height="96" rx="8" fill="var(--surface)" stroke="var(--border)"></rect>
+    <text x="334" y="76" font-size="11" font-weight="650" fill="var(--text)" font-family="inherit">产量与排放偏高</text>
+    <text x="334" y="98" font-size="10" fill="var(--muted)" font-family="inherit">社会边际成本 &gt; 私人</text>
+    <text x="334" y="118" font-size="10" fill="var(--muted)" font-family="inherit">市场均衡不是社会最优</text>
+    <line x1="140" y1="100" x2="168" y2="100" stroke="var(--border)" stroke-width="1.5"></line>
+    <line x1="292" y1="100" x2="320" y2="100" stroke="var(--border)" stroke-width="1.5"></line>
+    <rect x="16" y="182" width="428" height="52" rx="8" fill="var(--accent-soft)" stroke="var(--accent)"></rect>
+    <text x="30" y="204" font-size="11" font-weight="650" fill="var(--text)" font-family="inherit">矫正：税 40 元/吨，或上限 6 万吨</text>
+    <text x="30" y="224" font-size="10" fill="var(--muted)" font-family="inherit">企业每多排一吨，必须多付 40 元或少一吨许可证</text>
+    <rect x="16" y="250" width="428" height="36" rx="8" fill="var(--surface-2)" stroke="var(--border)"></rect>
+    <text x="30" y="273" font-size="10.5" fill="var(--accent)" font-family="inherit">结果：排放 6 万吨；减排成本 120 万元 + 外部损害 240 万元 = 社会成本 360 万元</text>
+  </svg>
+  <figcaption>图 1：外部性的机制链。私人账本漏掉 400 万元外部损害，税或上限把边际损害装回企业决策，排放从 10 万吨降到 6 万吨。数值为教学假设。</figcaption>
+</figure>
+
+<figure>
+  <svg role="img" aria-labelledby="fig-ext-mac-title fig-ext-mac-desc" viewBox="0 0 460 300" width="100%">
+    <title id="fig-ext-mac-title">边际减排成本阶梯与 40 元庇古税</title>
+    <desc id="fig-ext-mac-desc">四段减排成本分别为 20、40、60、90 元/吨，每段 2 万吨；40 元税率接受前两段共 4 万吨减排，排放降到 6 万吨。图为教学算例，不是真实减排成本数据。</desc>
+    <line x1="90" y1="236" x2="420" y2="236" stroke="var(--border)" stroke-width="1.2"></line>
+    <line x1="90" y1="236" x2="90" y2="38" stroke="var(--border)" stroke-width="1.2"></line>
+    <rect x="100" y="196" width="64" height="40" fill="var(--accent)" opacity="0.82"></rect>
+    <rect x="176" y="156" width="64" height="80" fill="var(--accent)" opacity="0.82"></rect>
+    <rect x="252" y="116" width="64" height="120" fill="var(--surface-2)" stroke="var(--border)"></rect>
+    <rect x="328" y="66" width="64" height="170" fill="var(--surface-2)" stroke="var(--border)"></rect>
+    <line x1="90" y1="156" x2="420" y2="156" stroke="var(--gold)" stroke-width="2"></line>
+    <text x="426" y="160" font-size="10" fill="var(--gold)" font-family="inherit" text-anchor="end">税 40 元</text>
+    <g fill="var(--text)" font-size="10" font-family="inherit" text-anchor="middle">
+      <text x="132" y="188">20 元</text>
+      <text x="208" y="148">40 元</text>
+      <text x="284" y="108">60 元</text>
+      <text x="360" y="58">90 元</text>
+      <text x="132" y="256">0–2 万吨</text>
+      <text x="208" y="256">2–4 万吨</text>
+      <text x="284" y="256">4–6 万吨</text>
+      <text x="360" y="256">6–8 万吨</text>
+    </g>
+    <text x="92" y="30" font-size="10.5" fill="var(--muted)" font-family="inherit">减排成本（元/吨）</text>
+    <text x="32" y="150" font-size="10" fill="var(--accent)" font-family="inherit">税下减排</text>
+    <text x="32" y="166" font-size="10" fill="var(--muted)" font-family="inherit">4 万吨</text>
+  </svg>
+  <figcaption>图 2：40 元税只接受成本低于或等于 40 元的减排段，共减排 4 万吨；成本 60 和 90 元的后两段继续交税更便宜。数值为教学假设。</figcaption>
+</figure>
+
+<figure>
+  <svg role="img" aria-labelledby="fig-ext-compare-title fig-ext-compare-desc" viewBox="0 0 460 300" width="100%">
+    <title id="fig-ext-compare-title">庇古税与总量控制的五个比较维度</title>
+    <desc id="fig-ext-compare-desc">庇古税固定价格、数量随反应变化，收入归政府；总量控制固定数量、价格由市场决定，拍卖收入归政府或免费发放给企业。两者在不确定、分配和交易成本上不同。图为教学对照，不是政策建议。</desc>
+    <rect x="16" y="44" width="208" height="236" rx="8" fill="var(--surface)" stroke="var(--border)"></rect>
+    <rect x="236" y="44" width="208" height="236" rx="8" fill="var(--surface-2)" stroke="var(--border)"></rect>
+    <text x="30" y="68" font-size="12" font-weight="650" fill="var(--accent)" font-family="inherit">庇古税</text>
+    <text x="250" y="68" font-size="12" font-weight="650" fill="var(--accent)" font-family="inherit">总量控制</text>
+    <g fill="var(--text)" font-size="10" font-family="inherit">
+      <text x="30" y="96">价格确定</text><text x="250" y="96">数量确定</text>
+      <text x="30" y="126">数量随企业反应变化</text><text x="250" y="126">价格随稀缺程度变化</text>
+      <text x="30" y="156">税收归政府</text><text x="250" y="156">拍卖归政府，免费发放归企业</text>
+      <text x="30" y="186">适合损害较稳定</text><text x="250" y="186">适合上限较确定</text>
+      <text x="30" y="216">调整税率有政治成本</text><text x="250" y="216">配额分配有政治成本</text>
+      <text x="30" y="246">价格下限可设，但难保数量</text><text x="250" y="246">价格上限可设，但难保交付</text>
+    </g>
+    <text x="16" y="24" font-size="10.5" fill="var(--muted)" font-family="inherit">同一个目标：让边际损害进入企业决策；差别在价格与数量哪个先被固定。</text>
+  </svg>
+  <figcaption>图 3：税与上限的对照。税先固定价格、数量由反应决定；上限先固定数量、价格由市场决定。两者都能把边际损害内部化，但价格确定性和数量确定性不可同时保证。教学对照，不是政策建议。</figcaption>
+</figure>
+
+<figure>
+  <svg role="img" aria-labelledby="fig-ext-boundary-title fig-ext-boundary-desc" viewBox="0 0 460 320" width="100%">
+    <title id="fig-ext-boundary-title">给外部性定价前要过的五道检查</title>
+    <desc id="fig-ext-boundary-desc">依次检查损害能否按单位测度、边际损害是否稳定、排放点能否计量、是否发生泄漏、交易与执法成本是否可控。任何一项不通过，价格工具都可能把名义减排变成账面游戏。图为教学示意。</desc>
+    <rect x="16" y="40" width="428" height="44" rx="7" fill="var(--surface)" stroke="var(--border)"></rect>
+    <text x="30" y="67" font-size="10.5" fill="var(--text)" font-family="inherit">1. 损害能按单位测度吗？不能 → 先做损害评估，不要急着定价</text>
+    <rect x="16" y="94" width="428" height="44" rx="7" fill="var(--surface)" stroke="var(--border)"></rect>
+    <text x="30" y="121" font-size="10.5" fill="var(--text)" font-family="inherit">2. 边际损害稳定吗？不稳定 → 分区、分时或阈值型工具</text>
+    <rect x="16" y="148" width="428" height="44" rx="7" fill="var(--surface)" stroke="var(--border)"></rect>
+    <text x="30" y="175" font-size="10.5" fill="var(--text)" font-family="inherit">3. 排放点可计量吗？面源 → 监控、投入品税或共同治理</text>
+    <rect x="16" y="202" width="428" height="44" rx="7" fill="var(--surface)" stroke="var(--border)"></rect>
+    <text x="30" y="229" font-size="10.5" fill="var(--text)" font-family="inherit">4. 会泄漏到未管制地区吗？会 → 边境调节或更宽覆盖</text>
+    <rect x="16" y="256" width="428" height="44" rx="7" fill="var(--surface)" stroke="var(--border)"></rect>
+    <text x="30" y="283" font-size="10.5" fill="var(--text)" font-family="inherit">5. 交易与执法成本可控吗？不可控 → 简化工具或直接监管</text>
+  </svg>
+  <figcaption>图 4：价格工具的适用边界。损害测度、边际稳定性、排放点计量、泄漏和交易成本五项都要过；这是教学检查表，不是政策模板。</figcaption>
+</figure>
+
+<figure>
+  <svg role="img" aria-labelledby="wbf-eco-038-pm25-5-zh-t wbf-eco-038-pm25-5-zh-d" viewBox="0 0 460 280" width="100%">
+<title id="wbf-eco-038-pm25-5-zh-t">PM2.5 年均暴露浓度：五国（1990—2023）</title>
+<desc id="wbf-eco-038-pm25-5-zh-d">世界银行 PM2.5 人口加权年均暴露浓度（微克/立方米），1990—2023 年五国完整年度序列，共 34 个年度观测。</desc>
+<line x1="42" y1="228" x2="422" y2="228" stroke="var(--border)" stroke-width="1"/>
+<line x1="42" y1="44" x2="42" y2="228" stroke="var(--border)" stroke-width="1"/>
+<polyline fill="none" stroke="var(--accent)" stroke-width="1.6" points="42.0,100.1 53.5,100.8 65.0,100.1 76.5,99.4 88.1,98.7 99.6,100.8 111.1,97.3 122.6,96.5 134.1,95.8 145.6,95.1 157.2,93.0 168.7,91.7 180.2,90.4 191.7,91.6 203.2,93.1 214.7,90.3 226.2,78.2 237.8,72.7 249.3,74.5 260.8,78.2 272.3,81.4 283.8,69.3 295.3,82.3 306.8,72.4 318.4,70.0 329.9,79.7 341.4,93.1 352.9,100.0 364.4,114.7 375.9,118.8 387.5,130.0 399.0,135.7 410.5,135.8 422.0,135.5"/>
+<polyline fill="none" stroke="#2f6f8f" stroke-width="1.6" points="42.0,186.8 53.5,186.7 65.0,187.1 76.5,187.6 88.1,188.0 99.6,187.3 111.1,188.9 122.6,189.4 134.1,189.8 145.6,190.3 157.2,191.3 168.7,193.7 180.2,194.0 191.7,195.0 203.2,197.4 214.7,195.0 226.2,200.1 237.8,202.8 249.3,204.6 260.8,207.6 272.3,207.9 283.8,207.4 295.3,209.7 306.8,210.7 318.4,210.7 329.9,211.9 341.4,214.0 352.9,213.0 364.4,212.8 375.9,214.3 387.5,212.9 399.0,211.3 410.5,213.8 422.0,215.3"/>
+<polyline fill="none" stroke="#8a6f2d" stroke-width="1.6" points="42.0,197.4 53.5,197.4 65.0,197.4 76.5,197.4 88.1,197.4 99.6,197.5 111.1,197.3 122.6,197.3 134.1,197.3 145.6,197.2 157.2,197.1 168.7,198.0 180.2,198.8 191.7,199.8 203.2,200.4 214.7,199.5 226.2,193.6 237.8,190.0 249.3,191.1 260.8,192.7 272.3,196.8 283.8,196.4 295.3,194.9 306.8,196.2 318.4,193.8 329.9,194.6 341.4,198.3 352.9,198.6 364.4,198.0 375.9,199.3 387.5,201.7 399.0,200.7 410.5,197.9 422.0,201.0"/>
+<polyline fill="none" stroke="#6b4c9a" stroke-width="1.6" points="42.0,166.2 53.5,166.6 65.0,167.8 76.5,169.0 88.1,170.1 99.6,169.8 111.1,172.5 122.6,173.7 134.1,174.8 145.6,176.0 157.2,177.9 168.7,181.5 180.2,179.4 191.7,177.2 203.2,184.2 214.7,183.2 226.2,187.3 237.8,190.0 249.3,191.2 260.8,188.5 272.3,187.0 283.8,188.2 295.3,196.2 306.8,194.3 318.4,194.7 329.9,198.8 341.4,199.9 352.9,199.6 364.4,198.4 375.9,205.8 387.5,208.6 399.0,205.9 410.5,206.8 422.0,209.4"/>
+<polyline fill="none" stroke="#3f7d4f" stroke-width="1.6" points="42.0,74.2 53.5,77.5 65.0,77.6 76.5,77.8 88.1,77.9 99.6,84.4 111.1,78.2 122.6,78.3 134.1,78.5 145.6,78.6 157.2,75.6 168.7,76.6 180.2,74.0 191.7,70.0 203.2,75.3 214.7,73.7 226.2,80.4 237.8,79.8 249.3,74.0 260.8,70.8 272.3,72.5 283.8,62.0 295.3,68.4 306.8,70.8 318.4,72.6 329.9,73.4 341.4,63.9 352.9,61.5 364.4,56.7 375.9,66.5 387.5,71.0 399.0,60.1 410.5,75.9 422.0,65.1"/>
+<text x="42" y="36" font-size="9" fill="var(--muted)" font-family="inherit">60.7 微克/立方米（年均）</text>
+<text x="42" y="242" font-size="9" fill="var(--muted)" font-family="inherit">3 微克/立方米（年均）</text>
+<text x="42" y="256" font-size="9" fill="var(--muted)" font-family="inherit">1990</text>
+<text x="422" y="256" font-size="9" text-anchor="end" fill="var(--muted)" font-family="inherit">2023</text>
+<text x="48" y="42" font-size="8.5" fill="var(--accent)" font-family="inherit">中国</text>
+<text x="120" y="42" font-size="8.5" fill="#2f6f8f" font-family="inherit">美国</text>
+<text x="192" y="42" font-size="8.5" fill="#8a6f2d" font-family="inherit">日本</text>
+<text x="264" y="42" font-size="8.5" fill="#6b4c9a" font-family="inherit">德国</text>
+<text x="336" y="42" font-size="8.5" fill="#3f7d4f" font-family="inherit">印度</text>
+</svg>
+  <figcaption>图 5：PM2.5 年均暴露浓度：五国（1990—2023）。单位：微克/立方米（年均）；样本：1990—2023 年5国完整年度序列，共 34 个年度观测（中国、美国、日本、德国、印度）；数据来源：World Bank Open Data（EN.ATM.PM25.MC.M3），见来源[13]；可复算数据表：docs/data-verification/wb-eco-038-pm25.csv。</figcaption>
+</figure>
+
+<h2 id="section-7">常见误解</h2>
+<p><strong>“庇古税一定等于全部外部损害。”</strong> 最优税率等于目标产量处的边际外部损害，不是把总损害平均摊到每一吨。总损害包含存量影响，边际损害只看最后一吨。</p>
+<p><strong>“总量控制一定比税更环保。”</strong> 上限更紧当然排放更少，但过紧会让边际减排成本高于边际损害，社会为最后几吨付出过多。数量工具保证上限，不保证效率。</p>
+<p><strong>“税收收入是额外收益，可以随便花。”</strong> 税收是转移，不是资源；真正成本是减排和损害。收入使用影响分配和其余税负，但不能把转移收入当成社会净收益。</p>
+<p><strong>“许可证免费发放和拍卖等价。”</strong> 对边际减排激励可能等价，但分配差别很大：免费发放把稀缺租金送给现有排放者，拍卖把租金留给公共预算。</p>
+<p><strong>“外部性都能用价格解决。”</strong> 非点源、损害阈值、严重泄漏和高执法成本会让价格工具失灵；此时直接监管、技术标准或公共投资可能更有效。</p>
+<h2 id="section-8">关联</h2>
+<ul>
+<li>与 <strong>ECO-005 需求、供给与市场均衡</strong> 的关系：外部性使社会成本曲线高于私人成本曲线，均衡产量和价格要放在同一张供需图上读。</li>
+<li>与 <strong>ECO-010 外部性与公共品</strong> 的关系：那一篇讲外部性定义、正负外部性和公共品；这一篇讲负外部性的政策工具、税率与上限的比较。</li>
+<li>与 <strong>ECO-009 竞争与垄断</strong> 的关系：许可证市场也可能出现市场势力；竞争政策与环保政策要一起看。</li>
+<li>与 <strong>ECO-029 环境、能源与农业</strong> 的关系：碳定价、能源转型和农业面源污染，是本文工具的具体应用场景。</li>
+<li>背景入口：[5][6] 只用于查找同主题的官方数据与规则，不替代正文证据。</li>
+</ul>
+<h2 id="section-9">练习</h2>
+<ol>
+<li>概念辨别：庇古税和总量控制分别固定了价格还是数量？哪一个更适合“损害上限绝对不能突破”的场景？</li>
+<li>计算：边际损害 30 元/吨，减排选项为 10 元、30 元、50 元各 1 万吨。征 30 元税时企业减排多少？社会成本是多少？</li>
+<li>适用条件：某地农业化肥面源污染难以计量，直接按化肥含氮量征税与给每块田发许可证，哪个更可行？说明理由。</li>
+<li>用 100 字说明“外部性、庇古税与总量控制：价格工具何时有效”里的核心指标，必须写出分母和单位。</li>
+<li>把“外部性与庇古税”与“总量控制与许可证交易”各写成一个可观察变量，并指出二者的时间差。</li>
+<li>给“价格工具的适用边界”找一个规则变化，说明它如何改变样本覆盖。</li>
+<li>结合《外部性、庇古税与总量控制：价格工具何时有效》：用本文的方法做一次反事实：只改变一个变量，其他条件保持不变。</li>
+<li>结合《外部性、庇古税与总量控制：价格工具何时有效》：如果换一个独立来源，哪一个数量级最可能变化？为什么？</li>
+<li>结合《外部性、庇古税与总量控制：价格工具何时有效》：写一条可证伪判断，包含观察信号、等待时间和复核指标。</li>
+<li><strong>概念迁移。</strong> 把《外部性、庇古税与总量控制：价格工具何时有效》中“外部性与庇古税”的核心机制迁移到一个你熟悉的新情境：写出前提条件、传导步骤，以及一个会使该机制失效的反例。</li>
+<li><strong>角色分析。</strong> 选择文中一个主体，列出它在事件前后的收益、约束与信息集，再说明哪一项约束最可能因制度变化而松动；重点围绕“外部性与庇古税”。</li>
+<li><strong>来源复核（高阶）。</strong> 在《外部性、庇古税与总量控制：价格工具何时有效》中，核心来源[1]《Principles of Economics 3e, 12.1 The Economics of Pollution》（OpenStax）支持正文的哪项主张？请写出该主张，并给出两条核对来源时效与口径的检查步骤。</li>
+<li><strong>跨文综合（高阶）。</strong> 本文「关联」指出：与 ECO-005 需求、供给与市场均衡 的关系：外部性使社会成本曲线高于私人成本曲线，均衡产量和价格要放在同一张供需图上读。请结合《外部性、庇古税与总量控制：价格工具何时有效》的核心概念解释这一关联，并写出本文与其中一篇相关文章在问题、证据或边界上的一个区别。</li>
+</ol>
+<details>
+<summary>参考答案</summary>
+
+<p><strong>12.</strong> 参考答案：来源[1]为 OpenStax 的《Principles of Economics 3e, 12.1 The Economics of Pollution》（<a href="https://openstax.org/books/principles-economics-3e/pages/12-1-the-economics-of-pollution%EF%BC%8C%E8%AE%BF%E9%97%AE%E6%97%A5%E6%9C%9F" rel="noopener noreferrer">https://openstax.org/books/principles-economics-3e/pages/12-1-the-economics-of-pollution，访问日期</a> 2026-11-23），登记为核心来源；其支持的主张见「主张与来源核对表」[1] 行，作答时须用自己的话写出该行主张，并说明它属于定义、统计口径还是制度背景。时效与口径检查可写：① 核对访问日期与正文引用的统计期或条款版本是否一致；② 回到来源页确认指标代码、单位或条款口径未被更新，若有更新则按「主张与来源核对表」重核对应主张。</p>
+<p><strong>13.</strong> 参考答案：与 ECO-005 需求、供给与市场均衡 的关系：外部性使社会成本曲线高于私人成本曲线，均衡产量和价格要放在同一张供需图上读。结合本文的核心内容：外部性（externality）指一项活动对第三方造成成本或收益，却没有通过价格结算。 作答时还应写出边界或反例：“税收收入是额外收益，可以随便花。 与相关文章的区别可落在研究对象、数据或样本口径、或结论可外推的条件上；只要论点与正文一致即可。</p>
+</details>
+
+<h2 id="section-10">统计与制度背景</h2>
+<p>本主题的官方统计口径与制度背景可参见[4]。这些页面用于核对概念边界与数据入口，不替代正文中带日期的具体数字。</p>
+<h2 id="section-11">资料照片与档案图像</h2>
+<p>以下照片用于补充实物、机构或历史背景，均来自允许商业使用与改编的开放许可来源；照片是资料补充，不替代正文中的解释图与数据。</p>
+<figure class="photo-figure" id="photo-PH-ECO-038-01">
+  <picture>
+    <source type="image/webp" srcset="/photos/PH-ECO-038-01/PH-ECO-038-01-640.webp 640w, /photos/PH-ECO-038-01/PH-ECO-038-01-1024.webp 1024w" sizes="(max-width: 720px) 100vw, 720px">
+    <img src="/photos/PH-ECO-038-01/PH-ECO-038-01-1024.webp" alt="工业污染与公共空间（资料照片）" width="1024" height="686" loading="lazy" decoding="async">
+  </picture>
+  <figcaption>照片 1：工业污染与公共空间。资料照片（来源页记录年代：2007-11-13）；具体年代与地点以原始来源页为准。 <span class="photo-credit">作者：Thomas Berg；来源：Wikimedia Commons；许可：CC BY-SA 2.0；已裁切、缩放并转为 WebP。 · <a href="https://commons.wikimedia.org/wiki/File:Factory_Emitting_Smoke.jpg" rel="noopener noreferrer">来源页</a> · <a href="https://creativecommons.org/licenses/by-sa/2.0" rel="noopener noreferrer">CC BY-SA 2.0</a></span></figcaption>
+</figure>
+
+<figure class="photo-figure" id="photo-PH-ECO-038-02">
+  <picture>
+    <source type="image/webp" srcset="/photos/PH-ECO-038-02/PH-ECO-038-02-640.webp 640w, /photos/PH-ECO-038-02/PH-ECO-038-02-1024.webp 1024w" sizes="(max-width: 720px) 100vw, 720px">
+    <img src="/photos/PH-ECO-038-02/PH-ECO-038-02-1024.webp" alt="工业污染与公共空间（资料照片）" width="958" height="704" loading="lazy" decoding="async">
+  </picture>
+  <figcaption>照片 2：工业污染与公共空间。资料照片（来源页记录日期：2009-03-06）；具体年代与地点以原始来源页为准。 <span class="photo-credit">作者：Dav!dB；来源：Wikimedia Commons；许可：Public domain；已裁切、缩放并转为 WebP。 · <a href="https://commons.wikimedia.org/wiki/File:Israel_DeadSea_Factories_chimneys(center)_-_Mar2009.JPG" rel="noopener noreferrer">来源页</a> · Public domain</span></figcaption>
+</figure>
+
+<h2 id="section-12">主张与来源核对表</h2>
+<p>下表把正文引用的来源与它们分别支持的主张逐条对应，便于逐项复算与核查；来源编号与文末来源清单一致，不新增来源，也不把同一来源用于它没有支持的主张。</p>
+<table>
+<thead>
+<tr>
+<th>来源</th>
+<th>支持的主要主张</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>[1] OpenStax</td>
+<td>用于核对负外部性、社会成本等于私人成本加外部成本，以及市场产量高于社会最优产量的定义；正文企业数字为教学示例。</td>
+</tr>
+<tr>
+<td>[2] OpenStax</td>
+<td>用于核对庇古税、可交易许可证、数量上限与价格工具的区别；正文不把税收收入或免费分配写成社会净收益。</td>
+</tr>
+<tr>
+<td>[3] U.S. Environmental Protection Agency</td>
+<td>用于核对社会成本估计依赖贴现率、损害函数和排放情景，不是单一固定数字；正文不把教学税率写成官方社会成本。</td>
+</tr>
+<tr>
+<td>[4] IMF</td>
+<td>该页提供本主题的官方统计、制度或数据入口，用作背景阅读；本篇具体数字仍以正文已有来源为准。</td>
+</tr>
+<tr>
+<td>[5] FRED</td>
+<td>仅作为同主题的官方数据与制度入口，供读者继续查找；正文具体数字和判断仍以原有来源为准。</td>
+</tr>
+<tr>
+<td>[6] World Bank</td>
+<td>仅作为同主题的官方数据与制度入口，供读者继续查找；正文具体数字和判断仍以原有来源为准。</td>
+</tr>
+<tr>
+<td>[7] World Bank</td>
+<td>世界银行世界发展指标（WDI）“B-READY: International Trade Pillar 1: Quality of Regulations for International Trade”提供该主题的跨国统计口径，可作为正文宏观与制度背景的数据入口；文中带日期的具体数字与判断仍以原有来源为准。</td>
+</tr>
+<tr>
+<td>[8] World Bank</td>
+<td>世界银行公开指标“Taxes on international trade (% of revenue)”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。</td>
+</tr>
+<tr>
+<td>[9] World Bank</td>
+<td>世界银行公开指标“Producer Price for Millet (per tonne, current US$)”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。</td>
+</tr>
+<tr>
+<td>[10] World Bank</td>
+<td>世界银行公开指标“Producer Price for Millet (per tonne, current LCU)”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。</td>
+</tr>
+<tr>
+<td>[11] World Bank</td>
+<td>世界银行公开指标“Producer Price for Maize (per tonne, current US$)”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。</td>
+</tr>
+<tr>
+<td>[12] World Bank</td>
+<td>世界银行公开指标“Firms filling taxes electronically (% of firms)”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。</td>
+</tr>
+<tr>
+<td>[13] 世界银行</td>
+<td>用于展示空气污染这一典型负外部性的长期水平；人口加权浓度来自卫星与地面监测融合的估计值，不是单个城市或监测站的读数。</td>
+</tr>
+</tbody></table>
+<h2 id="section-13">来源</h2>
+<ol>
+<li>OpenStax, <em>Principles of Economics 3e</em>, 12.1 The Economics of Pollution. <a href="https://openstax.org/books/principles-economics-3e/pages/12-1-the-economics-of-pollution" rel="noopener noreferrer">https://openstax.org/books/principles-economics-3e/pages/12-1-the-economics-of-pollution</a></li>
+<li>OpenStax, <em>Principles of Economics 3e</em>, 12.3 Market-Oriented Environmental Tools. <a href="https://openstax.org/books/principles-economics-3e/pages/12-3-market-oriented-environmental-tools" rel="noopener noreferrer">https://openstax.org/books/principles-economics-3e/pages/12-3-market-oriented-environmental-tools</a></li>
+<li>U.S. Environmental Protection Agency, <em>EPA&#39;s Report on the Social Cost of Greenhouse Gases: Estimates Incorporating Recent Scientific Advances</em>. <a href="https://www.epa.gov/environmental-economics" rel="noopener noreferrer">https://www.epa.gov/environmental-economics</a></li>
+<li>International Monetary Fund. <em>Back to Basics: GDP</em>. IMF. <a href="https://www.imf.org/external/pubs/ft/fandd/basics/index-0629.htm" rel="noopener noreferrer">https://www.imf.org/external/pubs/ft/fandd/basics/index-0629.htm</a>（访问日期：2026-11-25）</li>
+<li>Federal Reserve Bank of St. Louis. <em>FRED economic data</em>. FRED. <a href="https://fred.stlouisfed.org/" rel="noopener noreferrer">https://fred.stlouisfed.org/</a>（访问日期：2026-11-25）</li>
+<li>World Bank. <em>World Development Indicators</em>. World Bank. <a href="https://data.worldbank.org/" rel="noopener noreferrer">https://data.worldbank.org/</a>（访问日期：2026-11-25）</li>
+<li>World Bank. <em>B-READY: International Trade Pillar 1: Quality of Regulations for International Trade — World Development Indicators</em>. World Bank. <a href="https://data.worldbank.org/indicator/IC.BRE.IT.P1" rel="noopener noreferrer">https://data.worldbank.org/indicator/IC.BRE.IT.P1</a>（访问日期：2026-12-19）</li>
+<li>World Bank. <em>Taxes on international trade (% of revenue) — World Bank Open Data indicator</em>. World Bank. <a href="https://data.worldbank.org/indicator/GC.TAX.INTT.RV.ZS" rel="noopener noreferrer">https://data.worldbank.org/indicator/GC.TAX.INTT.RV.ZS</a>（访问日期：2026-12-19）</li>
+<li>World Bank. <em>Producer Price for Millet (per tonne, current US$) — World Bank Open Data indicator</em>. World Bank. <a href="https://data.worldbank.org/indicator/AG.CRP.MLT.CD" rel="noopener noreferrer">https://data.worldbank.org/indicator/AG.CRP.MLT.CD</a>（访问日期：2026-12-19）</li>
+<li>World Bank. <em>Producer Price for Millet (per tonne, current LCU) — World Bank Open Data indicator</em>. World Bank. <a href="https://data.worldbank.org/indicator/AG.CRP.MLT.CN" rel="noopener noreferrer">https://data.worldbank.org/indicator/AG.CRP.MLT.CN</a>（访问日期：2026-12-19）</li>
+<li>World Bank. <em>Producer Price for Maize (per tonne, current US$) — World Bank Open Data indicator</em>. World Bank. <a href="https://data.worldbank.org/indicator/AG.CRP.MZE.CD" rel="noopener noreferrer">https://data.worldbank.org/indicator/AG.CRP.MZE.CD</a>（访问日期：2026-12-19）</li>
+<li>World Bank. <em>Firms filling taxes electronically (% of firms) — World Bank Open Data indicator</em>. World Bank. <a href="https://data.worldbank.org/indicator/IC.FRM.TAXE.ZS" rel="noopener noreferrer">https://data.worldbank.org/indicator/IC.FRM.TAXE.ZS</a>（访问日期：2026-12-19）</li>
+<li>World Bank. <em>World Bank Open Data indicator EN.ATM.PM25.MC.M3: PM2.5 air pollution, mean annual exposure (micrograms per cubic meter)</em>. World Bank. <a href="https://data.worldbank.org/indicator/EN.ATM.PM25.MC.M3" rel="noopener noreferrer">https://data.worldbank.org/indicator/EN.ATM.PM25.MC.M3</a>（访问日期：2026-12-21）</li>
+</ol>
+  <section class="article-demo" id="demo-check" data-demo="check" data-lang="zh" aria-labelledby="demo-check-title" data-check-done="三项都能说清：这篇的核心已经过关。" data-check-pending="还差一项：回到正文对应小节，找一个反例或数字再讲一遍。" data-check-count="已勾选"> <header class="demo-head"> <div class="demo-head-top"> <p class="demo-eyebrow">动手演示</p> <button class="demo-reset" type="button" data-demo-reset>恢复默认</button> </div> <h2 id="demo-check-title">读完自检：三句话能不能说清</h2> <p class="demo-intro">不用背定义。把下面三句逐个勾上，看自己能不能用自己的话讲清机制、算例和边界。</p> </header>          <div class="demo-check"> <ul class="demo-check-list"> <li> <label> <input type="checkbox" data-check-index="0"> <span>用边际外部损害设定庇古税起点，并写出社会边际成本与私人边际成本的关系。</span> </label> </li><li> <label> <input type="checkbox" data-check-index="1"> <span>用减排阶梯算例比较税收与可交易许可证下的减排量、社会成本和许可证价格。</span> </label> </li><li> <label> <input type="checkbox" data-check-index="2"> <span>能说出一个本文结论不适用的条件</span> </label> </li> </ul> <p class="demo-check-status" data-out="checkStatus" role="status"> 已勾选 0 / 3
+</p> </div> <p class="demo-footnote">数字为教学假设，用来展示关系，不构成预测或投资建议。</p> </section><script type="module" src="/_astro/ArticleDemo.astro_astro_type_script_index_0_lang.Bmsl2eJv.js"></script> <p class="notice"> 本文已通过当前发布门槛；事实、计算与译文如有修订，会同步更新两个语言版本。 </p> <section class="article-cite" aria-labelledby="cite-heading"> <h2 id="cite-heading">引用这篇</h2> <p>非商业引用请注明作者、标题、本站和链接；第三方来源按原许可。</p> <code data-cite-text>外部性、庇古税与总量控制：价格工具何时有效。巫妖投资，2026-11-23。https://economics.51invest.com/learn/externalities-pigouvian-taxes-and-cap-and-trade/</code> <div class="cite-actions"> <button type="button" data-copy-cite>复制引用</button> <span data-cite-status role="status" aria-live="polite"></span> </div> </section> <nav class="article-pager" aria-label="同站上一篇与下一篇"> <a href="/learn/growth-accounting-capital-deepening-and-tfp/"> <small>上一篇</small> <strong>增长核算：资本深化、人力资本与 TFP</strong> </a> <a class="next" href="/learn/monetary-policy-transmission-channels-and-lags/"> <small>下一篇</small> <strong>货币政策传导：利率、信用与资产负债表渠道</strong> </a> </nav> <p> <a class="button secondary" href="/"> <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class> <path d="M5 12h14"></path><path d="m13 6 6 6-6 6"></path>                </svg>返回分站 </a> </p> </div> <aside class="article-aside" aria-label="文章信息"> <section class="aside-card article-toc-aside"> <h2>本文目录</h2> <ol> <li><a href="#section-1">定义</a></li><li><a href="#section-2">直觉</a></li><li><a href="#section-3">正式表达</a></li><li><a href="#section-4">适用条件</a></li><li><a href="#section-5">例子与计算</a></li><li><a href="#section-6">图表</a></li><li><a href="#section-7">常见误解</a></li><li><a href="#section-8">关联</a></li><li><a href="#section-9">练习</a></li><li><a href="#section-10">统计与制度背景</a></li><li><a href="#section-11">资料照片与档案图像</a></li><li><a href="#section-12">主张与来源核对表</a></li><li><a href="#section-13">来源</a></li> </ol> </section> <section class="aside-card"> <h2>学习目标</h2> <ul> <li>用边际外部损害设定庇古税起点，并写出社会边际成本与私人边际成本的关系。</li><li>用减排阶梯算例比较税收与可交易许可证下的减排量、社会成本和许可证价格。</li><li>列出价格工具有效的六个条件，并识别损害阈值、非点源与泄漏造成的失效。</li> </ul> </section> <section class="aside-card"> <h2>必需先修</h2> <ul> <li> <a href="/learn/externalities-and-public-goods/">ECO-010 · 外部性与公共品</a> </li> </ul> </section> <section class="aside-card"> <h2>建议阅读</h2> <ul> <li> <a href="/learn/supply-demand-equilibrium/">ECO-005 · 供给需求与均衡</a> </li><li> <a href="/learn/competition-and-monopoly/">ECO-009 · 竞争与垄断</a> </li><li> <a href="/learn/environment-energy-and-agriculture/">ECO-029 · 环境能源与农业</a> </li> </ul> </section> <section class="aside-card"> <h2>AI 复核记录</h2> <p class="muted"> 本项目没有真人签字；下列状态来自 AI-only 编辑复核。 </p> <ul> <li> 事实与计算 ：AI 复核通过 </li><li> 学科 ：AI 复核通过 </li><li> 英文 ：AI 复核通过 </li><li> 页面 ：AI 复核通过 </li> </ul> <p class="muted"> 复核日期：2026-11-26 </p> </section> <section class="aside-card"> <h2>来源</h2> <div class="source"> <a href="https://openstax.org/books/principles-economics-3e/pages/12-1-the-economics-of-pollution" rel="noopener noreferrer" target="_blank">Principles of Economics 3e, 12.1 The Economics of Pollution</a> <p>Steven A. Greenlaw; David Shapiro; Daniel MacDonald · OpenStax</p> <p>访问：2026-11-23 · 许可：CC BY-NC-SA 4.0</p> <p>支持论点：用于核对负外部性、社会成本等于私人成本加外部成本，以及市场产量高于社会最优产量的定义；正文企业数字为教学示例。</p> </div><div class="source"> <a href="https://openstax.org/books/principles-economics-3e/pages/12-3-market-oriented-environmental-tools" rel="noopener noreferrer" target="_blank">Principles of Economics 3e, 12.3 Market-Oriented Environmental Tools</a> <p>Steven A. Greenlaw; David Shapiro; Daniel MacDonald · OpenStax</p> <p>访问：2026-11-23 · 许可：CC BY-NC-SA 4.0</p> <p>支持论点：用于核对庇古税、可交易许可证、数量上限与价格工具的区别；正文不把税收收入或免费分配写成社会净收益。</p> </div><div class="source"> <a href="https://www.epa.gov/environmental-economics" rel="noopener noreferrer" target="_blank">Environmental Economics</a> <p>U.S. Environmental Protection Agency · U.S. Environmental Protection Agency</p> <p>访问：2026-11-23 · 许可：U.S. Government work; public domain (17 U.S.C. §105); cite-only</p> <p>支持论点：用于核对社会成本估计依赖贴现率、损害函数和排放情景，不是单一固定数字；正文不把教学税率写成官方社会成本。</p> </div><div class="source"> <a href="https://data.worldbank.org/indicator/IC.BRE.IT.P1" rel="noopener noreferrer" target="_blank">B-READY: International Trade Pillar 1: Quality of Regulations for International Trade — World Development Indicators</a> <p>World Bank · World Bank</p> <p>访问：2026-12-19 · 许可：CC BY 4.0 (World Bank Dataset Terms of Use; attribution required)</p> <p>支持论点：世界银行世界发展指标（WDI）“B-READY: International Trade Pillar 1: Quality of Regulations for International Trade”提供该主题的跨国统计口径，可作为正文宏观与制度背景的数据入口；文中带日期的具体数字与判断仍以原有来源为准。</p> </div><div class="source"> <a href="https://data.worldbank.org/indicator/GC.TAX.INTT.RV.ZS" rel="noopener noreferrer" target="_blank">Taxes on international trade (% of revenue) — World Bank Open Data indicator</a> <p>World Bank · World Bank</p> <p>访问：2026-12-19 · 许可：World Bank Open Data terms of use; cite-only</p> <p>支持论点：世界银行公开指标“Taxes on international trade (% of revenue)”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。</p> </div><div class="source"> <a href="https://data.worldbank.org/indicator/AG.CRP.MLT.CD" rel="noopener noreferrer" target="_blank">Producer Price for Millet (per tonne, current US$) — World Bank Open Data indicator</a> <p>World Bank · World Bank</p> <p>访问：2026-12-19 · 许可：World Bank Open Data terms of use; cite-only</p> <p>支持论点：世界银行公开指标“Producer Price for Millet (per tonne, current US$)”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。</p> </div><div class="source"> <a href="https://data.worldbank.org/indicator/AG.CRP.MLT.CN" rel="noopener noreferrer" target="_blank">Producer Price for Millet (per tonne, current LCU) — World Bank Open Data indicator</a> <p>World Bank · World Bank</p> <p>访问：2026-12-19 · 许可：World Bank Open Data terms of use; cite-only</p> <p>支持论点：世界银行公开指标“Producer Price for Millet (per tonne, current LCU)”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。</p> </div><div class="source"> <a href="https://data.worldbank.org/indicator/AG.CRP.MZE.CD" rel="noopener noreferrer" target="_blank">Producer Price for Maize (per tonne, current US$) — World Bank Open Data indicator</a> <p>World Bank · World Bank</p> <p>访问：2026-12-19 · 许可：World Bank Open Data terms of use; cite-only</p> <p>支持论点：世界银行公开指标“Producer Price for Maize (per tonne, current US$)”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。</p> </div><div class="source"> <a href="https://data.worldbank.org/indicator/IC.FRM.TAXE.ZS" rel="noopener noreferrer" target="_blank">Firms filling taxes electronically (% of firms) — World Bank Open Data indicator</a> <p>World Bank · World Bank</p> <p>访问：2026-12-19 · 许可：World Bank Open Data terms of use; cite-only</p> <p>支持论点：世界银行公开指标“Firms filling taxes electronically (% of firms)”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。</p> </div><div class="source"> <a href="https://data.worldbank.org/indicator/EN.ATM.PM25.MC.M3" rel="noopener noreferrer" target="_blank">World Bank Open Data indicator EN.ATM.PM25.MC.M3: PM2.5 air pollution, mean annual exposure (micrograms per cubic meter)</a> <p>World Bank · World Bank</p> <p>访问：2026-12-21 · 许可：CC BY 4.0 (World Bank Open Data)</p> <p>支持论点：用于展示空气污染这一典型负外部性的长期水平；人口加权浓度来自卫星与地面监测融合的估计值，不是单个城市或监测站的读数。</p> </div> </section> <section class="aside-card"> <h2>背景入口</h2> <p class="muted"> 这些链接只帮助继续查找，不替代正文证据；具体数字和判断仍以上面的来源为准。 </p> <div class="source"> <a href="https://www.imf.org/external/pubs/ft/fandd/basics/index-0629.htm" rel="noopener noreferrer" target="_blank">Back to Basics: Economic Concepts Explained</a> <p>International Monetary Fund · IMF</p> <p>访问：2026-11-25 · 许可：IMF site terms, cite-only</p> </div><div class="source"> <a href="https://fred.stlouisfed.org/" rel="noopener noreferrer" target="_blank">FRED economic data</a> <p>Federal Reserve Bank of St. Louis · FRED</p> <p>访问：2026-11-25 · 许可：FRED terms of use</p> </div><div class="source"> <a href="https://data.worldbank.org/" rel="noopener noreferrer" target="_blank">World Development Indicators</a> <p>World Bank · World Bank</p> <p>访问：2026-11-25 · 许可：World Bank terms of use</p> </div> </section> </aside> </div> </article><script type="module">var e=document.querySelector(`[data-reading-progress] span`),t=document.querySelector(`article`);if(e&&t){let n=()=>{let n=t.offsetTop,r=t.offsetHeight-window.innerHeight,i=r>0?(window.scrollY-n)/r:0;e.style.width=`${Math.min(1,Math.max(0,i))*100}%`};window.addEventListener(`scroll`,n,{passive:!0}),window.addEventListener(`resize`,n),n()}var n=document.querySelector(`[data-copy-cite]`),r=document.querySelector(`[data-cite-text]`),i=document.querySelector(`[data-cite-status]`);n?.addEventListener(`click`,async()=>{if(!r)return;let e=r.textContent?.trim()??``;try{await navigator.clipboard.writeText(e),i&&(i.textContent=document.documentElement.lang===`en`?`Copied`:`已复制`)}catch{i&&(i.textContent=document.documentElement.lang===`en`?`Copy failed; select the text manually.`:`复制失败，请手动选择文字。`)}window.setTimeout(()=>{i&&(i.textContent=``)},2500)});</script>  </main> <footer class="site-footer"> <div class="container footer-inner"> <div class="footer-brand"> <span class="footer-mascot"><img src="/_astro/neutral-96.C_O3EMQo.webp" srcset="/_astro/neutral-96.C_O3EMQo.webp 96w, /_astro/neutral-192.DqZtmO9K.webp 192w" sizes="28px" width="28" height="28" alt class="mascot" loading="lazy" decoding="async"></span> <div> <strong>巫妖投资 51Invest</strong> <p class="footer-note">非商业免费知识站。每篇标出来源与口径；这里没有投资建议。审校为 AI-only，不冒充人工签字或外部同行评议。</p> </div> </div> <nav class="footer-links" aria-label="页脚链接"> <a href="https://51invest.com/">首页</a><a href="https://51invest.com/contents/">内容地图</a><a href="https://51invest.com/topics/">主题聚合</a><a href="https://51invest.com/glossary/">术语表</a><a href="https://51invest.com/search/">搜索</a><a href="https://charts.51invest.com/">图表</a><a href="https://curriculum.51invest.com/">课程</a><a href="https://ai.51invest.com/">AI 工具</a><a href="https://51invest.com/image-credits/">图片来源</a><a href="https://51invest.com/about/">关于</a><a href="https://51invest.com/method/">方法</a><a href="https://51invest.com/corrections/">更正</a><a href="https://51invest.com/privacy/">隐私</a><a href="https://nav.51invest.com/">导航</a> </nav> </div> </footer> <nav class="core-mobile-nav" aria-label="快捷导航"> <a class="core-mobile-link" href="https://51invest.com/" aria-label="首页" title="首页"> <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class>    <path d="m3 10 9-7 9 7"></path><path d="M5 9v11h14V9"></path><path d="M9 20v-6h6v6"></path>             </svg> <span>首页</span> </a><a class="core-mobile-link active" href="/" aria-current="page" aria-label="经济学" title="经济学"> <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class>           <path d="M4 19V5"></path><path d="M4 19h16"></path><path d="m7 15 3-4 3 2 4-6"></path>      </svg> <span>经济学</span> </a><a class="core-mobile-link" href="https://curriculum.51invest.com/" aria-label="课程" title="课程"> <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class>  <path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H20v18H6.5A2.5 2.5 0 0 1 4 18.5z"></path><path d="M4 18.5A2.5 2.5 0 0 1 6.5 16H20"></path>               </svg> <span>课程</span> </a><a class="core-mobile-link" href="https://charts.51invest.com/" aria-label="图表" title="图表"> <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class>           <path d="M4 19V5"></path><path d="M4 19h16"></path><path d="m7 15 3-4 3 2 4-6"></path>      </svg> <span>图表</span> </a><a class="core-mobile-link" href="https://ai.51invest.com/" aria-label="AI 工具" title="AI 工具"> <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class>                <path d="M9 3h6"></path><path d="M10 3v5L5 17a3 3 0 0 0 2.6 4h8.8a3 3 0 0 0 2.6-4L14 8V3"></path><path d="M7 15h10"></path> </svg> <span>AI 工具</span> </a> </nav><script type="module">var e=document.documentElement,t=[`auto`,`light`,`dark`],n=matchMedia(`(prefers-color-scheme: dark)`),r=()=>{let t=e.dataset.themeMode;return t===`light`||t===`dark`?t:`auto`},i=()=>{let e=location.hostname.toLowerCase();return e===`51invest.com`||e.endsWith(`.51invest.com`)?`; Domain=.51invest.com`:``},a=e=>{try{localStorage.setItem(`51invest-theme`,e)}catch{}try{let t=location.protocol===`https:`?`; Secure`:``;document.cookie=`51invest-theme=${e}; Path=/; Max-Age=31536000; SameSite=Lax${i()}${t}`}catch{}},o=e=>{document.querySelectorAll(`[data-theme-toggle]`).forEach(t=>{let n=t.dataset[`label${e[0].toUpperCase()}${e.slice(1)}`];n&&(t.setAttribute(`aria-label`,n),t.setAttribute(`title`,n))})},s=t=>{e.dataset.themeMode=t,e.dataset.theme=t===`auto`?n.matches?`dark`:`light`:t,a(t),o(t)};o(r()),document.querySelectorAll(`[data-theme-toggle]`).forEach(e=>{e.addEventListener(`click`,()=>{s(t[(t.indexOf(r())+1)%t.length])})}),n.addEventListener(`change`,()=>{r()===`auto`&&(e.dataset.theme=n.matches?`dark`:`light`)}),document.querySelectorAll(`[data-language-link]`).forEach(e=>{e.addEventListener(`click`,()=>{let t=e.dataset.languageLink;if(t===`zh`||t===`en`){try{localStorage.setItem(`51invest-language`,JSON.stringify(t))}catch{}try{let e=location.protocol===`https:`?`; Secure`:``;document.cookie=`51invest-language=${t}; Path=/; Max-Age=31536000; SameSite=Lax${i()}${e}`}catch{}}})});</script> </body> </html>
