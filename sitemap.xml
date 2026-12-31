@@ -29,6 +29,7 @@
   <url><loc>https://economics.51invest.com/en/learn/contracts-specific-assets-organizational-boundaries/</loc></url>
   <url><loc>https://economics.51invest.com/en/learn/defaults-nudges-public-services/</loc></url>
   <url><loc>https://economics.51invest.com/en/learn/demography-savings-potential-growth-2026/</loc></url>
+  <url><loc>https://economics.51invest.com/en/learn/difference-in-differences-parallel-trends-2026/</loc></url>
   <url><loc>https://economics.51invest.com/en/learn/digital-platforms-network-effects-market-power-2026/</loc></url>
   <url><loc>https://economics.51invest.com/en/learn/eco-m02-case-2026/</loc></url>
   <url><loc>https://economics.51invest.com/en/learn/eco-m03-case-2026/</loc></url>
@@ -53,12 +54,14 @@
   <url><loc>https://economics.51invest.com/en/learn/gdp-and-national-accounts/</loc></url>
   <url><loc>https://economics.51invest.com/en/learn/gdp-measurement-digital-economy-2026/</loc></url>
   <url><loc>https://economics.51invest.com/en/learn/gdp-revisions-and-quarterly-noise/</loc></url>
+  <url><loc>https://economics.51invest.com/en/learn/globalization-deglobalization-history-corporations-migration-2026/</loc></url>
   <url><loc>https://economics.51invest.com/en/learn/governance-indicators-comparability/</loc></url>
   <url><loc>https://economics.51invest.com/en/learn/growth-accounting-capital-deepening-and-tfp/</loc></url>
   <url><loc>https://economics.51invest.com/en/learn/growth-and-productivity/</loc></url>
   <url><loc>https://economics.51invest.com/en/learn/health-economics-insurance-moral-hazard-health-production/</loc></url>
   <url><loc>https://economics.51invest.com/en/learn/housing-affordability-land-commuting-zoning/</loc></url>
   <url><loc>https://economics.51invest.com/en/learn/human-capital-returns-education-2026/</loc></url>
+  <url><loc>https://economics.51invest.com/en/learn/identification-did-iv-rd/</loc></url>
   <url><loc>https://economics.51invest.com/en/learn/income-distribution-and-inequality/</loc></url>
   <url><loc>https://economics.51invest.com/en/learn/industrial-policy-competition-2026/</loc></url>
   <url><loc>https://economics.51invest.com/en/learn/industrial-policy-supply-chain-reconfiguration-2026/</loc></url>
@@ -75,6 +78,7 @@
   <url><loc>https://economics.51invest.com/en/learn/law-organizations-and-comparative-economies/</loc></url>
   <url><loc>https://economics.51invest.com/en/learn/margin-and-incentives/</loc></url>
   <url><loc>https://economics.51invest.com/en/learn/market-concentration-entry-barriers-and-platform-competition/</loc></url>
+  <url><loc>https://economics.51invest.com/en/learn/measurement-error-attenuation-instrumental-variables-2026/</loc></url>
   <url><loc>https://economics.51invest.com/en/learn/merger-review-concentration-hhi-cr4/</loc></url>
   <url><loc>https://economics.51invest.com/en/learn/monetary-policy-transmission-channels-and-lags/</loc></url>
   <url><loc>https://economics.51invest.com/en/learn/monetary-policy-transmission/</loc></url>
@@ -96,7 +100,10 @@
   <url><loc>https://economics.51invest.com/en/learn/scale-scope-and-capacity-utilization/</loc></url>
   <url><loc>https://economics.51invest.com/en/learn/scaling-behavioural-interventions-defaults-ethics/</loc></url>
   <url><loc>https://economics.51invest.com/en/learn/scarcity-and-choice/</loc></url>
+  <url><loc>https://economics.51invest.com/en/learn/seasonality-seasonal-adjustment-2026/</loc></url>
   <url><loc>https://economics.51invest.com/en/learn/supply-demand-equilibrium/</loc></url>
+  <url><loc>https://economics.51invest.com/en/learn/synthetic-control-regional-policy-case-studies-2026/</loc></url>
+  <url><loc>https://economics.51invest.com/en/learn/tariff-history-trade-wars-comparative-2026/</loc></url>
   <url><loc>https://economics.51invest.com/en/learn/tariffs-quotas-trade-agreements-welfare-ledger/</loc></url>
   <url><loc>https://economics.51invest.com/en/learn/tfp-growth-accounting-2026/</loc></url>
   <url><loc>https://economics.51invest.com/en/learn/tfp-residual-measurement-intangibles/</loc></url>
@@ -133,6 +140,7 @@
   <url><loc>https://economics.51invest.com/learn/contracts-specific-assets-organizational-boundaries/</loc></url>
   <url><loc>https://economics.51invest.com/learn/defaults-nudges-public-services/</loc></url>
   <url><loc>https://economics.51invest.com/learn/demography-savings-potential-growth-2026/</loc></url>
+  <url><loc>https://economics.51invest.com/learn/difference-in-differences-parallel-trends-2026/</loc></url>
   <url><loc>https://economics.51invest.com/learn/digital-platforms-network-effects-market-power-2026/</loc></url>
   <url><loc>https://economics.51invest.com/learn/eco-m02-case-2026/</loc></url>
   <url><loc>https://economics.51invest.com/learn/eco-m03-case-2026/</loc></url>
@@ -157,12 +165,14 @@
   <url><loc>https://economics.51invest.com/learn/gdp-and-national-accounts/</loc></url>
   <url><loc>https://economics.51invest.com/learn/gdp-measurement-digital-economy-2026/</loc></url>
   <url><loc>https://economics.51invest.com/learn/gdp-revisions-and-quarterly-noise/</loc></url>
+  <url><loc>https://economics.51invest.com/learn/globalization-deglobalization-history-corporations-migration-2026/</loc></url>
   <url><loc>https://economics.51invest.com/learn/governance-indicators-comparability/</loc></url>
   <url><loc>https://economics.51invest.com/learn/growth-accounting-capital-deepening-and-tfp/</loc></url>
   <url><loc>https://economics.51invest.com/learn/growth-and-productivity/</loc></url>
   <url><loc>https://economics.51invest.com/learn/health-economics-insurance-moral-hazard-health-production/</loc></url>
   <url><loc>https://economics.51invest.com/learn/housing-affordability-land-commuting-zoning/</loc></url>
   <url><loc>https://economics.51invest.com/learn/human-capital-returns-education-2026/</loc></url>
+  <url><loc>https://economics.51invest.com/learn/identification-did-iv-rd/</loc></url>
   <url><loc>https://economics.51invest.com/learn/income-distribution-and-inequality/</loc></url>
   <url><loc>https://economics.51invest.com/learn/industrial-policy-competition-2026/</loc></url>
   <url><loc>https://economics.51invest.com/learn/industrial-policy-supply-chain-reconfiguration-2026/</loc></url>
@@ -179,6 +189,7 @@
   <url><loc>https://economics.51invest.com/learn/law-organizations-and-comparative-economies/</loc></url>
   <url><loc>https://economics.51invest.com/learn/margin-and-incentives/</loc></url>
   <url><loc>https://economics.51invest.com/learn/market-concentration-entry-barriers-and-platform-competition/</loc></url>
+  <url><loc>https://economics.51invest.com/learn/measurement-error-attenuation-instrumental-variables-2026/</loc></url>
   <url><loc>https://economics.51invest.com/learn/merger-review-concentration-hhi-cr4/</loc></url>
   <url><loc>https://economics.51invest.com/learn/monetary-policy-transmission-channels-and-lags/</loc></url>
   <url><loc>https://economics.51invest.com/learn/monetary-policy-transmission/</loc></url>
@@ -200,7 +211,10 @@
   <url><loc>https://economics.51invest.com/learn/scale-scope-and-capacity-utilization/</loc></url>
   <url><loc>https://economics.51invest.com/learn/scaling-behavioural-interventions-defaults-ethics/</loc></url>
   <url><loc>https://economics.51invest.com/learn/scarcity-and-choice/</loc></url>
+  <url><loc>https://economics.51invest.com/learn/seasonality-seasonal-adjustment-2026/</loc></url>
   <url><loc>https://economics.51invest.com/learn/supply-demand-equilibrium/</loc></url>
+  <url><loc>https://economics.51invest.com/learn/synthetic-control-regional-policy-case-studies-2026/</loc></url>
+  <url><loc>https://economics.51invest.com/learn/tariff-history-trade-wars-comparative-2026/</loc></url>
   <url><loc>https://economics.51invest.com/learn/tariffs-quotas-trade-agreements-welfare-ledger/</loc></url>
   <url><loc>https://economics.51invest.com/learn/tfp-growth-accounting-2026/</loc></url>
   <url><loc>https://economics.51invest.com/learn/tfp-residual-measurement-intangibles/</loc></url>
@@ -227,7 +241,6 @@
   <url><loc>https://economics.51invest.com/research/en/learn/data-revisions-vintages-real-time-2026/</loc></url>
   <url><loc>https://economics.51invest.com/research/en/learn/data-units-and-definitions/</loc></url>
   <url><loc>https://economics.51invest.com/research/en/learn/data-versioning-pipelines-and-reproducible-experiments/</loc></url>
-  <url><loc>https://economics.51invest.com/research/en/learn/difference-in-differences-parallel-trends-2026/</loc></url>
   <url><loc>https://economics.51invest.com/research/en/learn/difference-in-differences-staggered-adoption-2026/</loc></url>
   <url><loc>https://economics.51invest.com/research/en/learn/event-study-abnormal-returns-2026/</loc></url>
   <url><loc>https://economics.51invest.com/research/en/learn/event-study-basics/</loc></url>
@@ -246,14 +259,12 @@
   <url><loc>https://economics.51invest.com/research/en/learn/frequency-and-time-alignment/</loc></url>
   <url><loc>https://economics.51invest.com/research/en/learn/heteroskedasticity-robust-errors-2026/</loc></url>
   <url><loc>https://economics.51invest.com/research/en/learn/hypothesis-testing-and-practical-significance/</loc></url>
-  <url><loc>https://economics.51invest.com/research/en/learn/identification-did-iv-rd/</loc></url>
   <url><loc>https://economics.51invest.com/research/en/learn/indexing-logarithms-and-growth-rates/</loc></url>
   <url><loc>https://economics.51invest.com/research/en/learn/instrumental-variables-weak-instruments-2026/</loc></url>
   <url><loc>https://economics.51invest.com/research/en/learn/leads-lags-and-forecasting/</loc></url>
   <url><loc>https://economics.51invest.com/research/en/learn/linear-regression-introduction/</loc></url>
   <url><loc>https://economics.51invest.com/research/en/learn/mathematical-foundations/</loc></url>
   <url><loc>https://economics.51invest.com/research/en/learn/matrices-calculus-and-numerical-stability/</loc></url>
-  <url><loc>https://economics.51invest.com/research/en/learn/measurement-error-attenuation-instrumental-variables-2026/</loc></url>
   <url><loc>https://economics.51invest.com/research/en/learn/meta-analysis-effect-size-heterogeneity-publication-bias/</loc></url>
   <url><loc>https://economics.51invest.com/research/en/learn/missing-data-outliers-and-sample-selection/</loc></url>
   <url><loc>https://economics.51invest.com/research/en/learn/missing-data-vintages-pit-2026/</loc></url>
@@ -283,11 +294,9 @@
   <url><loc>https://economics.51invest.com/research/en/learn/rolling-window-structural-break/</loc></url>
   <url><loc>https://economics.51invest.com/research/en/learn/sampling-and-confidence-intervals/</loc></url>
   <url><loc>https://economics.51invest.com/research/en/learn/seasonal-adjustment-and-revisions/</loc></url>
-  <url><loc>https://economics.51invest.com/research/en/learn/seasonality-seasonal-adjustment-2026/</loc></url>
   <url><loc>https://economics.51invest.com/research/en/learn/stocks-and-flows/</loc></url>
   <url><loc>https://economics.51invest.com/research/en/learn/structural-breaks-rolling-windows-2026/</loc></url>
   <url><loc>https://economics.51invest.com/research/en/learn/survivorship-bias-and-trading-costs/</loc></url>
-  <url><loc>https://economics.51invest.com/research/en/learn/synthetic-control-regional-policy-case-studies-2026/</loc></url>
   <url><loc>https://economics.51invest.com/research/en/learn/tail-correlation-and-copula/</loc></url>
   <url><loc>https://economics.51invest.com/research/en/learn/trends-nonstationarity-and-spurious-regression/</loc></url>
   <url><loc>https://economics.51invest.com/research/en/learn/triangulation-satellite-text-administrative-data/</loc></url>
@@ -310,7 +319,6 @@
   <url><loc>https://economics.51invest.com/research/learn/data-revisions-vintages-real-time-2026/</loc></url>
   <url><loc>https://economics.51invest.com/research/learn/data-units-and-definitions/</loc></url>
   <url><loc>https://economics.51invest.com/research/learn/data-versioning-pipelines-and-reproducible-experiments/</loc></url>
-  <url><loc>https://economics.51invest.com/research/learn/difference-in-differences-parallel-trends-2026/</loc></url>
   <url><loc>https://economics.51invest.com/research/learn/difference-in-differences-staggered-adoption-2026/</loc></url>
   <url><loc>https://economics.51invest.com/research/learn/event-study-abnormal-returns-2026/</loc></url>
   <url><loc>https://economics.51invest.com/research/learn/event-study-basics/</loc></url>
@@ -329,14 +337,12 @@
   <url><loc>https://economics.51invest.com/research/learn/frequency-and-time-alignment/</loc></url>
   <url><loc>https://economics.51invest.com/research/learn/heteroskedasticity-robust-errors-2026/</loc></url>
   <url><loc>https://economics.51invest.com/research/learn/hypothesis-testing-and-practical-significance/</loc></url>
-  <url><loc>https://economics.51invest.com/research/learn/identification-did-iv-rd/</loc></url>
   <url><loc>https://economics.51invest.com/research/learn/indexing-logarithms-and-growth-rates/</loc></url>
   <url><loc>https://economics.51invest.com/research/learn/instrumental-variables-weak-instruments-2026/</loc></url>
   <url><loc>https://economics.51invest.com/research/learn/leads-lags-and-forecasting/</loc></url>
   <url><loc>https://economics.51invest.com/research/learn/linear-regression-introduction/</loc></url>
   <url><loc>https://economics.51invest.com/research/learn/mathematical-foundations/</loc></url>
   <url><loc>https://economics.51invest.com/research/learn/matrices-calculus-and-numerical-stability/</loc></url>
-  <url><loc>https://economics.51invest.com/research/learn/measurement-error-attenuation-instrumental-variables-2026/</loc></url>
   <url><loc>https://economics.51invest.com/research/learn/meta-analysis-effect-size-heterogeneity-publication-bias/</loc></url>
   <url><loc>https://economics.51invest.com/research/learn/missing-data-outliers-and-sample-selection/</loc></url>
   <url><loc>https://economics.51invest.com/research/learn/missing-data-vintages-pit-2026/</loc></url>
@@ -366,11 +372,9 @@
   <url><loc>https://economics.51invest.com/research/learn/rolling-window-structural-break/</loc></url>
   <url><loc>https://economics.51invest.com/research/learn/sampling-and-confidence-intervals/</loc></url>
   <url><loc>https://economics.51invest.com/research/learn/seasonal-adjustment-and-revisions/</loc></url>
-  <url><loc>https://economics.51invest.com/research/learn/seasonality-seasonal-adjustment-2026/</loc></url>
   <url><loc>https://economics.51invest.com/research/learn/stocks-and-flows/</loc></url>
   <url><loc>https://economics.51invest.com/research/learn/structural-breaks-rolling-windows-2026/</loc></url>
   <url><loc>https://economics.51invest.com/research/learn/survivorship-bias-and-trading-costs/</loc></url>
-  <url><loc>https://economics.51invest.com/research/learn/synthetic-control-regional-policy-case-studies-2026/</loc></url>
   <url><loc>https://economics.51invest.com/research/learn/tail-correlation-and-copula/</loc></url>
   <url><loc>https://economics.51invest.com/research/learn/trends-nonstationarity-and-spurious-regression/</loc></url>
   <url><loc>https://economics.51invest.com/research/learn/triangulation-satellite-text-administrative-data/</loc></url>
